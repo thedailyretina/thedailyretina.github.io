@@ -1,6 +1,59 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "issues": [
+    {
+      "date": "2026-11-30",
+      "top": [
+        {
+          "h": "Fellow-eye macular neovascularization reached a 3-year cumulative incidence of 11.1% in a prospective Asian cohort with unilateral nAMD",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43103588/",
+          "src": "Ophthalmology Retina (PubMed)"
+        },
+        {
+          "h": "The international MUV taskforce issued consensus multimodal imaging guidelines for sarcoidosis-associated choroidal nodules and multifocal choroiditis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43103589/",
+          "src": "Ophthalmology Retina (PubMed)"
+        }
+      ],
+      "items": [
+        {
+          "section": "research",
+          "h": "Fellow-eye macular neovascularization reached a 3-year cumulative incidence of 11.1% in a prospective Asian cohort with unilateral nAMD",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43103588/",
+          "src": "Ophthalmology Retina (PubMed)",
+          "ctx": "Among 351 patients with treatment-naive unilateral nAMD, the 3-year cumulative incidence of incident fellow-eye atrophy (new RORA, in eyes without pre-existing GA) was 4.6%. Incident MNV was independently associated with baseline fellow-eye OCTA flow signal (adjusted HR, 5.55; 95% CI, 2.35-13.14), double-layer sign, reticular pseudodrusen, and first-eye type 3 MNV, a small subgroup (adjusted HR, 3.73; 95% CI, 1.42-9.80)",
+          "tag": "nAMD",
+          "lead": true
+        },
+        {
+          "section": "guidelines",
+          "h": "The international MUV taskforce issued consensus multimodal imaging guidelines for sarcoidosis-associated choroidal nodules and multifocal choroiditis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43103589/",
+          "src": "Ophthalmology Retina (PubMed)",
+          "ctx": "Developed through a systematic literature review and nominal group technique, the guidelines name FFA, ICGA, and OCT as key modalities, note that tuberculomas often show intense early hyperfluorescence that can help distinguish them from sarcoid nodules, and cite OCT and OCTA for detecting complications such as choroidal neovascularization.",
+          "tag": "Uveitis"
+        }
+      ],
+      "lead": {
+        "section": "research",
+        "h": "Fellow-eye macular neovascularization reached a 3-year cumulative incidence of 11.1% in a prospective Asian cohort with unilateral nAMD",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43103588/",
+        "src": "Ophthalmology Retina (PubMed)",
+        "ctx": "Among 351 patients with treatment-naive unilateral nAMD, the 3-year cumulative incidence of incident fellow-eye atrophy (new RORA, in eyes without pre-existing GA) was 4.6%. Incident MNV was independently associated with baseline fellow-eye OCTA flow signal (adjusted HR, 5.55; 95% CI, 2.35-13.14), double-layer sign, reticular pseudodrusen, and first-eye type 3 MNV, a small subgroup (adjusted HR, 3.73; 95% CI, 1.42-9.80)",
+        "tag": "nAMD",
+        "why": "The study identifies baseline fellow-eye OCT and OCTA features, along with first-eye type 3 MNV, that were associated with fellow-eye MNV in an Asian cohort in which overall fellow-eye progression was relatively infrequent."
+      },
+      "numbers": [
+        {
+          "big": "11.1%",
+          "label": "3-year cumulative incidence of fellow-eye MNV among patients with unilateral nAMD."
+        },
+        {
+          "big": "351",
+          "label": "patients with treatment-naive unilateral nAMD followed prospectively."
+        }
+      ]
+    },
     {
       "date": "2026-11-27",
       "top": [
