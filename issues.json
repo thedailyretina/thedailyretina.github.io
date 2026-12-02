@@ -2,6 +2,80 @@
   "updated": "2026-12-02",
   "issues": [
     {
+      "date": "2026-12-02",
+      "top": [
+        {
+          "h": "FDA has accepted for priority review IDEAYA's new drug application for darovasertib plus crizotinib in metastatic uveal melanoma",
+          "url": "https://www.prnewswire.com/news-releases/ideaya-biosciences-announces-fda-acceptance-of-new-drug-application-for-darovasertib-in-combination-with-crizotinib-for-patients-with-metastatic-uveal-melanoma-302952133.html",
+          "src": "IDEAYA Biosciences (press release)"
+        },
+        {
+          "h": "Semaglutide showed disproportionate reporting of diabetic retinopathy and other retinopathy-related events in WHO VigiBase",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43120203/",
+          "src": "Graefe's Archive (PubMed)"
+        },
+        {
+          "h": "Pooled population-based incidence of central retinal artery occlusion was 1.92 per 100,000 person-years in a meta-analysis of 14 studies",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43112425/",
+          "src": "Retina (PubMed)"
+        }
+      ],
+      "items": [
+        {
+          "section": "fda",
+          "h": "FDA has accepted for priority review IDEAYA's new drug application for darovasertib plus crizotinib in metastatic uveal melanoma",
+          "url": "https://www.prnewswire.com/news-releases/ideaya-biosciences-announces-fda-acceptance-of-new-drug-application-for-darovasertib-in-combination-with-crizotinib-for-patients-with-metastatic-uveal-melanoma-302952133.html",
+          "src": "IDEAYA Biosciences (press release)",
+          "ctx": "The application, IDEAYA's first, was submitted under the Real-Time Oncology Review program and carries a target action date of May 30, 2027. The company says results from the OptimUM-02 and OptimUM-01 trials support its confidence in the combination's potential, and FDA does not currently plan an advisory committee meeting.",
+          "tag": "Oncology",
+          "lead": true
+        },
+        {
+          "section": "research",
+          "h": "Semaglutide showed disproportionate reporting of diabetic retinopathy and other retinopathy-related events in WHO VigiBase",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43120203/",
+          "src": "Graefe's Archive (PubMed)",
+          "ctx": "Of 28,442 unique semaglutide report-drug-PT records, 1,765 involved ophthalmic events, and the comparative reporting odds ratio for diabetic retinopathy versus SGLT-2 inhibitors was 13.28 (95% CI, 8.61-20.49); the authors call the findings hypothesis-generating because spontaneous reports cannot establish causality.",
+          "tag": "DR"
+        },
+        {
+          "section": "research",
+          "h": "Pooled population-based incidence of central retinal artery occlusion was 1.92 per 100,000 person-years in a meta-analysis of 14 studies",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43112425/",
+          "src": "Retina (PubMed)",
+          "ctx": "Incidence was highest in Asia (3.28), followed by Europe (1.87) and North America (0.83), and the authors estimate about 150,000 new cases worldwide each year.",
+          "tag": "RAO"
+        },
+        {
+          "section": "research",
+          "h": "Retinal detachment repair in 46 eyes with glaucoma drainage devices achieved 71.7% single-surgery anatomic success at three months, but vision stayed poor",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43112422/",
+          "src": "Retina (PubMed)",
+          "ctx": "Success was 52.2% after excluding eyes with retained silicone oil, and mean visual acuity was about 20/900 at month 3 with no improvement through 12 months.",
+          "tag": "Surgery"
+        }
+      ],
+      "lead": {
+        "section": "fda",
+        "h": "FDA has accepted for priority review IDEAYA's new drug application for darovasertib plus crizotinib in metastatic uveal melanoma",
+        "url": "https://www.prnewswire.com/news-releases/ideaya-biosciences-announces-fda-acceptance-of-new-drug-application-for-darovasertib-in-combination-with-crizotinib-for-patients-with-metastatic-uveal-melanoma-302952133.html",
+        "src": "IDEAYA Biosciences (press release)",
+        "ctx": "The application, IDEAYA's first, was submitted under the Real-Time Oncology Review program and carries a target action date of May 30, 2027. The company says results from the OptimUM-02 and OptimUM-01 trials support its confidence in the combination's potential, and FDA does not currently plan an advisory committee meeting.",
+        "tag": "Oncology",
+        "why": "An FDA decision on an investigational all-oral PKC and c-MET inhibitor combination for metastatic uveal melanoma is now scheduled, which ocular oncology teams can factor into discussions with patients facing metastatic disease."
+      },
+      "numbers": [
+        {
+          "big": "13.28",
+          "label": "Comparative reporting odds ratio for diabetic retinopathy with semaglutide versus SGLT-2 inhibitors in VigiBase."
+        },
+        {
+          "big": "1.92 per 100,000 person-years",
+          "label": "Pooled population-based incidence of central retinal artery occlusion across 14 studies."
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "top": [
         {
