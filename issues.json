@@ -1,6 +1,80 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "issues": [
+    {
+      "date": "2026-12-01",
+      "top": [
+        {
+          "h": "Pre-filled syringes were associated with more IOP spikes than vial-drawn intravitreal injections in a 15-year single-center series",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43113745/",
+          "src": "Eye (PubMed)"
+        },
+        {
+          "h": "A meta-analysis of real-world voretigene neparvovec use pooled a 45% rate of chorioretinal atrophy",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43110401/",
+          "src": "American Journal of Ophthalmology (PubMed)"
+        },
+        {
+          "h": "Pioglitazone use was associated with a weaker anti-VEGF response in DME in a retrospective cohort",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43112431/",
+          "src": "Retina (PubMed)"
+        }
+      ],
+      "items": [
+        {
+          "section": "research",
+          "h": "Pre-filled syringes were associated with more IOP spikes than vial-drawn intravitreal injections in a 15-year single-center series",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43113745/",
+          "src": "Eye (PubMed)",
+          "ctx": "Across 151,657 injections in 20,802 patients, a rise of at least 10 mmHg followed 30.95% of pre-filled syringe injections vs 22.22% of vial injections, and post-injection IOP above 40 mmHg followed 1.90% vs 0.54% (both p < 0.001). The gap was largest for aflibercept 2 mg (IOP above 40 mmHg, 2.08% vs 0.38%), and spike rates were higher in eyes with previous glaucoma-clinic attendance.",
+          "tag": "Injections",
+          "lead": true
+        },
+        {
+          "section": "research",
+          "h": "A meta-analysis of real-world voretigene neparvovec use pooled a 45% rate of chorioretinal atrophy",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43110401/",
+          "src": "American Journal of Ophthalmology (PubMed)",
+          "ctx": "Across 18 studies (511 eyes), the pooled 12-month change was -2.45 log units in full-field stimulus threshold and -0.14 logMAR in BCVA, and the greater 12-month BCVA improvement in pediatric eyes was not sustained at longer follow-up.",
+          "tag": "Gene therapy"
+        },
+        {
+          "section": "research",
+          "h": "Pioglitazone use was associated with a weaker anti-VEGF response in DME in a retrospective cohort",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43112431/",
+          "src": "Retina (PubMed)",
+          "ctx": "Compared with 70 matched non-users with DME, 70 pioglitazone users had less 12-month central macular thickness reduction (88.6 vs 257.1 µm), smaller visual gains (+2.7 vs +16.6 ETDRS letters), and more injections (8.9 vs 5.6)",
+          "tag": "DME"
+        },
+        {
+          "section": "research",
+          "h": "Retinectomy for complex retinal detachment achieved a pooled 76.9% single-surgery anatomical success rate, on very low-certainty evidence",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43112423/",
+          "src": "Retina (PubMed)",
+          "ctx": "Pooling 76 mostly retrospective, non-comparative studies (4,489 eyes), final anatomical success was 85.5%, pooled postoperative BCVA was 20/460, and hypotony, elevated IOP or glaucoma, and recurrent PVR were among the most frequently reported adverse events.",
+          "tag": "Surgery"
+        }
+      ],
+      "lead": {
+        "section": "research",
+        "h": "Pre-filled syringes were associated with more IOP spikes than vial-drawn intravitreal injections in a 15-year single-center series",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43113745/",
+        "src": "Eye (PubMed)",
+        "ctx": "Across 151,657 injections in 20,802 patients, a rise of at least 10 mmHg followed 30.95% of pre-filled syringe injections vs 22.22% of vial injections, and post-injection IOP above 40 mmHg followed 1.90% vs 0.54% (both p < 0.001). The gap was largest for aflibercept 2 mg (IOP above 40 mmHg, 2.08% vs 0.38%), and spike rates were higher in eyes with previous glaucoma-clinic attendance.",
+        "tag": "Injections",
+        "why": "In this retrospective series, the delivery system and prior glaucoma care were associated with post-injection pressure spikes, which the authors say supports attention to both when anticipating IOP rise after injection."
+      },
+      "numbers": [
+        {
+          "big": "151,657",
+          "label": "intravitreal injections analyzed in the 15-year IOP-spike series."
+        },
+        {
+          "big": "45%",
+          "label": "pooled rate of chorioretinal atrophy after real-world voretigene neparvovec treatment."
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "top": [
