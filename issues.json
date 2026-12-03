@@ -1,6 +1,80 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "issues": [
+    {
+      "date": "2026-12-03",
+      "top": [
+        {
+          "h": "MeiraGTx has submitted a marketing authorisation application to the EMA for bota-vec in X-linked retinitis pigmentosa",
+          "url": "https://investors.meiragtx.com/news-releases/news-release-details/meiragtx-announces-submission-marketing-authorisation",
+          "src": "MeiraGTx"
+        },
+        {
+          "h": "Outlook Therapeutics says Lytenava (bevacizumab-vikg) is now available for ordering in the US",
+          "url": "https://www.biospace.com/press-releases/outlook-therapeutics-announces-lytenava-bevacizumab-vikg-injection-now-available-for-ordering",
+          "src": "Outlook Therapeutics via BioSpace"
+        },
+        {
+          "h": "Most well-controlled nAMD eyes stayed dry after switching to aflibercept 8 mg and extending to about 5 months",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43123502/",
+          "src": "Jpn J Ophthalmol"
+        }
+      ],
+      "items": [
+        {
+          "section": "industry",
+          "h": "MeiraGTx has submitted a marketing authorisation application to the EMA for bota-vec in X-linked retinitis pigmentosa",
+          "url": "https://investors.meiragtx.com/news-releases/news-release-details/meiragtx-announces-submission-marketing-authorisation",
+          "src": "MeiraGTx",
+          "ctx": "The application covers adult and pediatric patients with XLRP caused by confirmed RPGR variants, and bota-vec holds EU PRIME, ATMP, and orphan designations and US Fast Track and orphan designations. The company called it the first marketing authorization application filed globally for any treatment specifically addressing RPGR-XLRP and did not give an expected review timeline.",
+          "tag": "IRD",
+          "lead": true
+        },
+        {
+          "section": "industry",
+          "h": "Outlook Therapeutics says Lytenava (bevacizumab-vikg) is now available for ordering in the US",
+          "url": "https://www.biospace.com/press-releases/outlook-therapeutics-announces-lytenava-bevacizumab-vikg-injection-now-available-for-ordering",
+          "src": "Outlook Therapeutics via BioSpace",
+          "ctx": "The ophthalmic bevacizumab for nAMD is available for ordering through an unnamed authorized specialty distributor at a wholesale acquisition cost of $485 per unit, and the company has applied for a permanent J-code, with a decision anticipated in April 2027.",
+          "tag": "nAMD"
+        },
+        {
+          "section": "research",
+          "h": "Most well-controlled nAMD eyes stayed dry after switching to aflibercept 8 mg and extending to about 5 months",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43123502/",
+          "src": "Jpn J Ophthalmol",
+          "ctx": "In 68 eyes that had been dry for at least three consecutive 16-week intervals on aflibercept 2 mg, 88% remained anatomically dry at the 19-22-week assessment and recurrence occurred in 12%, most frequently in eyes with type 1 MNV or macular hemorrhage at presentation; the retrospective single-center study had no comparator group.",
+          "tag": "nAMD"
+        },
+        {
+          "section": "research",
+          "h": "A fluocinolone acetonide implant met its 12-month CST endpoint (≥20% CST reduction) in 60% of DME patients with inadequate prior dexamethasone response",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43117472/",
+          "src": "Ophthalmol Ther",
+          "ctx": "In this 20-patient single-arm pilot, CST fell from 489.6 to 380.5 microns while BCVA rose numerically from 64.9 to 68.0 letters (P = 0.16); six patients needed anti-VEGF rescue and one required micro-shunt surgery for IOP elevation.",
+          "tag": "DME"
+        }
+      ],
+      "lead": {
+        "section": "industry",
+        "h": "MeiraGTx has submitted a marketing authorisation application to the EMA for bota-vec in X-linked retinitis pigmentosa",
+        "url": "https://investors.meiragtx.com/news-releases/news-release-details/meiragtx-announces-submission-marketing-authorisation",
+        "src": "MeiraGTx",
+        "ctx": "The application covers adult and pediatric patients with XLRP caused by confirmed RPGR variants, and bota-vec holds EU PRIME, ATMP, and orphan designations and US Fast Track and orphan designations. The company called it the first marketing authorization application filed globally for any treatment specifically addressing RPGR-XLRP and did not give an expected review timeline.",
+        "tag": "IRD",
+        "why": "A potential first RPGR-specific gene therapy has now been submitted for EU regulatory review, for a condition the company says has no approved treatment."
+      },
+      "numbers": [
+        {
+          "big": "$485",
+          "label": "Wholesale acquisition cost per unit of Lytenava."
+        },
+        {
+          "big": "88%",
+          "label": "Eyes that remained anatomically dry at the 19-22-week assessment after switching to aflibercept 8 mg."
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "top": [
