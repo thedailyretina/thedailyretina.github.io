@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "note": "Only add dates from company releases, SEC filings, FDA or EMA (trade press only when it reports the primary source). 'confirmed' is the date of the source that last stated the timing. 'date' is set only for an exact day; 'when' is what the source says. Trials: industry-sponsored phase 3 and pivotal phase 2/3 retina trials that are recruiting or active, plus large network trials (DRCR/Jaeb and major multicenter academic studies). 'kind': 'trial' entries are dated by the estimated primary completion on ClinicalTrials.gov; replace with company readout guidance ('kind': 'readout') when a company states one. Before adding or keeping a trial, confirm it has not already reported results (company releases, SEC filings, trade press, registry results); if it has, drop it or move it to resolved. Every trial or readout title includes the trial acronym when one exists (registry acronym field, or the sponsor's name for the trial).",
   "items": [
     {
@@ -1105,6 +1105,21 @@
         "NCT05844982"
       ],
       "confirmed": "2026-11-09"
+    },
+    {
+      "id": "axv101-axis-start",
+      "status": "resolved",
+      "kind": "start",
+      "disease": "IRD",
+      "date": "2026-12-03",
+      "outcome": "First patient dosed",
+      "title": "AXV-101 AXIS phase 1 in BBS1-related retinal degeneration (Axovia Therapeutics)",
+      "detail": "Axovia Therapeutics dosed the first patient in the phase 1 AXIS trial of AXV-101 for the treatment of blindness associated with BBS1 mutations.",
+      "src": "Axovia Therapeutics release",
+      "url": "https://www.globenewswire.com/news-release/2026/12/03/3414495/0/en/axovia-therapeutics-doses-first-patient-in-phase-1-axis-trial-of-axv-101-for-the-treatment-of-blindness-associated-with-bbs1-mutations.html",
+      "nct": [
+        "NCT07269665"
+      ]
     },
     {
       "id": "opgx-rdh12-start",
