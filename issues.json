@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "issues": [
+    {
+      "date": "2026-12-04",
+      "top": [
+        {
+          "h": "Axovia has dosed the first patient in the phase 1 AXIS trial of AXV-101, a subretinal BBS1 gene therapy",
+          "url": "https://www.globenewswire.com/news-release/2026/12/03/3414495/0/en/axovia-therapeutics-doses-first-patient-in-phase-1-axis-trial-of-axv-101-for-the-treatment-of-blindness-associated-with-bbs1-mutations.html",
+          "src": "Axovia Therapeutics"
+        },
+        {
+          "h": "Exclusive electronic cigarette use was associated with a thicker subfoveal choroid and thinner outer retina in a Korean population-based cross-sectional study",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43131003/",
+          "src": "JAMA Ophthalmology"
+        },
+        {
+          "h": "JAMA Ophthalmology published a study titled \"Bifidobacterium longum Subspecies infantis and Retinopathy of Prematurity Severity.\"",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43130999/",
+          "src": "JAMA Ophthalmology"
+        }
+      ],
+      "items": [
+        {
+          "section": "industry",
+          "h": "Axovia has dosed the first patient in the phase 1 AXIS trial of AXV-101, a subretinal BBS1 gene therapy",
+          "url": "https://www.globenewswire.com/news-release/2026/12/03/3414495/0/en/axovia-therapeutics-doses-first-patient-in-phase-1-axis-trial-of-axv-101-for-the-treatment-of-blindness-associated-with-bbs1-mutations.html",
+          "src": "Axovia Therapeutics",
+          "ctx": "The first-in-human, open-label, dose-escalation trial plans to enroll up to 12 patients aged 4 to 17 years with BBS1-associated retinal degeneration and is currently enrolling at Moorfields Eye Hospital in the UK, comparing the treated eye with the untreated fellow eye. The independent data monitoring committee has confirmed that the trial will proceed with enrollment of additional patients in the initial dosing cohort, with cohort 1 safety to be reviewed in 1Q 2027.",
+          "tag": "Gene therapy",
+          "lead": true
+        },
+        {
+          "section": "research",
+          "h": "Exclusive electronic cigarette use was associated with a thicker subfoveal choroid and thinner outer retina in a Korean population-based cross-sectional study",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43131003/",
+          "src": "JAMA Ophthalmology",
+          "ctx": "Among 5023 adults in the Korea National Health and Nutrition Examination Survey, the 48 exclusive electronic cigarette users had an adjusted mean subfoveal choroidal thickness 52.10 µm greater than nonsmokers (95% CI, 21.14-83.07), though the exposure group was small.",
+          "tag": "Imaging"
+        },
+        {
+          "section": "research",
+          "h": "JAMA Ophthalmology published a study titled \"Bifidobacterium longum Subspecies infantis and Retinopathy of Prematurity Severity.\"",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43130999/",
+          "src": "JAMA Ophthalmology",
+          "ctx": "The abstract is not yet publicly available; the findings will be covered in a future issue once it is.",
+          "tag": "ROP"
+        }
+      ],
+      "lead": {
+        "section": "industry",
+        "h": "Axovia has dosed the first patient in the phase 1 AXIS trial of AXV-101, a subretinal BBS1 gene therapy",
+        "url": "https://www.globenewswire.com/news-release/2026/12/03/3414495/0/en/axovia-therapeutics-doses-first-patient-in-phase-1-axis-trial-of-axv-101-for-the-treatment-of-blindness-associated-with-bbs1-mutations.html",
+        "src": "Axovia Therapeutics",
+        "ctx": "The first-in-human, open-label, dose-escalation trial plans to enroll up to 12 patients aged 4 to 17 years with BBS1-associated retinal degeneration and is currently enrolling at Moorfields Eye Hospital in the UK, comparing the treated eye with the untreated fellow eye. The independent data monitoring committee has confirmed that the trial will proceed with enrollment of additional patients in the initial dosing cohort, with cohort 1 safety to be reviewed in 1Q 2027.",
+        "tag": "Gene therapy",
+        "why": "It is the first-in-human trial of AXV-101, which is designed to deliver a functional copy of the BBS1 gene, with the cohort 1 safety review planned for 1Q 2027 to decide on a higher-dose cohort."
+      },
+      "numbers": [
+        {
+          "big": "52.10 µm",
+          "label": "Adjusted difference in subfoveal choroidal thickness, exclusive electronic cigarette users vs nonsmokers."
+        },
+        {
+          "big": "12",
+          "label": "Maximum number of participants planned for the phase 1 AXIS trial."
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "top": [
