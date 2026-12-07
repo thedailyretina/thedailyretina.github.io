@@ -1,6 +1,104 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "issues": [
+    {
+      "date": "2026-12-07",
+      "top": [
+        {
+          "h": "FDA approves Alvotech's AVT06 as Jyelei (aflibercept-cyyn), an interchangeable biosimilar to Eylea 2 mg",
+          "url": "https://www.alvotech.com/newsroom/alvotech-receives-u-s-fda-approval-for-avt06-its-biosimilar-to-eylea",
+          "src": "Alvotech"
+        },
+        {
+          "h": "Cataract surgery was associated with a higher risk of progression from NPDR to PDR, and preoperative HbA1c did not significantly modify that risk",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139323/",
+          "src": "Ophthalmology Retina"
+        },
+        {
+          "h": "Intravitreal aflibercept 0.4 mg did not demonstrate noninferiority to laser for ROP in the phase 3 BUTTERFLEYE trial",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139124/",
+          "src": "Journal of AAPOS"
+        }
+      ],
+      "items": [
+        {
+          "section": "fda",
+          "h": "FDA approves Alvotech's AVT06 as Jyelei (aflibercept-cyyn), an interchangeable biosimilar to Eylea 2 mg",
+          "url": "https://www.alvotech.com/newsroom/alvotech-receives-u-s-fda-approval-for-avt06-its-biosimilar-to-eylea",
+          "src": "Alvotech",
+          "ctx": "Teva holds exclusive US commercialization rights, and under a previously announced settlement and license agreement with Regeneron, the companies secured a licensed US market entry date in the fourth quarter of 2026. The release does not give a specific launch date.",
+          "tag": "Biosimilars",
+          "lead": true
+        },
+        {
+          "section": "research",
+          "h": "Cataract surgery was associated with a higher risk of progression from NPDR to PDR, and preoperative HbA1c did not significantly modify that risk",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139323/",
+          "src": "Ophthalmology Retina",
+          "ctx": "In an Epic Cosmos cohort of 15,175 surgical patients and 213,063 controls, 757 surgical patients (5.0%) and 4,661 controls (2.2%) progressed to PDR (adjusted HR, 2.07; 95% CI, 1.91-2.24), with no significant HbA1c interaction (P = .317)",
+          "tag": "DR"
+        },
+        {
+          "section": "research",
+          "h": "Intravitreal aflibercept 0.4 mg did not demonstrate noninferiority to laser for ROP in the phase 3 BUTTERFLEYE trial",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139124/",
+          "src": "Journal of AAPOS",
+          "ctx": "Among 120 infants, treatment success at week 52 chronological age was 80% with aflibercept and 78% with laser (adjusted difference, 2%; 95.1% CI, -16% to 19%; noninferiority margin, 5%)",
+          "tag": "ROP"
+        },
+        {
+          "section": "research",
+          "h": "The senolytic foselutoclax (UBX1325) missed its noninferiority primary endpoint versus aflibercept in the phase 2b ASPIRE trial in DME",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139071/",
+          "src": "Aging",
+          "ctx": "In 52 patients with DME despite prior anti-VEGF treatment, UBX1325 10 μg produced gains of +5.2 letters at 24 weeks and +5.5 letters at 36 weeks but did not meet statistical noninferiority on the average of weeks 20 and 24.",
+          "tag": "DME"
+        },
+        {
+          "section": "fda",
+          "h": "FDA extends its review of Belite Bio's tinlarebant NDA for Stargardt disease type 1 by three months, to a PDUFA date of May 12, 2027",
+          "url": "https://investors.belitebio.com/news-releases/news-release-details/belite-bio-announces-extension-fda-review-timeline-tinlarebant",
+          "src": "Belite Bio",
+          "ctx": "The company said the extension provides the FDA with additional time to review information provided in support of the NDA.",
+          "tag": "IRD"
+        },
+        {
+          "section": "research",
+          "h": "A post hoc Protocol W analysis found numerically larger absolute event reductions with preventive aflibercept in more severe NPDR, with substantial added anti-VEGF exposure",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43145606/",
+          "src": "Diabetes, Obesity and Metabolism",
+          "ctx": "Across 399 eyes, the overall absolute risk reduction at day 1629 was 21.1 percentage points (95% CI, 11.3-31.1), ranging from 9.9 points at DRSS 43 to 29.6 points at DRSS 53 with imprecise between-category contrasts, and extra observed anti-VEGF injections per eye ranged from 7.92 to 8.66 across strata.",
+          "tag": "DR"
+        },
+        {
+          "section": "research",
+          "h": "Eyes with the CNTF implant showed slower progression on a new Foveal Threat Index in a post hoc analysis of a phase 3 MacTel trial",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43141044/",
+          "src": "Ophthalmology Science",
+          "ctx": "Among 93 eyes without baseline foveal involvement, the model-estimated 24-month FTI progression was 0.083 with the implant vs 0.238 with sham (difference, -0.156; 95% CI, -0.243 to -0.068)",
+          "tag": "MacTel"
+        }
+      ],
+      "lead": {
+        "section": "fda",
+        "h": "FDA approves Alvotech's AVT06 as Jyelei (aflibercept-cyyn), an interchangeable biosimilar to Eylea 2 mg",
+        "url": "https://www.alvotech.com/newsroom/alvotech-receives-u-s-fda-approval-for-avt06-its-biosimilar-to-eylea",
+        "src": "Alvotech",
+        "ctx": "Teva holds exclusive US commercialization rights, and under a previously announced settlement and license agreement with Regeneron, the companies secured a licensed US market entry date in the fourth quarter of 2026. The release does not give a specific launch date.",
+        "tag": "Biosimilars",
+        "why": "It adds an interchangeable aflibercept 2 mg biosimilar with a licensed US market entry date in the fourth quarter of 2026."
+      },
+      "numbers": [
+        {
+          "big": "2.07",
+          "label": "Adjusted hazard ratio for progression to PDR after cataract surgery vs no surgery in patients with NPDR."
+        },
+        {
+          "big": "21.1 percentage points",
+          "label": "Overall absolute risk reduction with preventive aflibercept at day 1629 in the post hoc Protocol W analysis of 399 eyes."
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "top": [
