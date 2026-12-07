@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "note": "Only add dates from company releases, SEC filings, FDA or EMA (trade press only when it reports the primary source). 'confirmed' is the date of the source that last stated the timing. 'date' is set only for an exact day; 'when' is what the source says. Trials: industry-sponsored phase 3 and pivotal phase 2/3 retina trials that are recruiting or active, plus large network trials (DRCR/Jaeb and major multicenter academic studies). 'kind': 'trial' entries are dated by the estimated primary completion on ClinicalTrials.gov; replace with company readout guidance ('kind': 'readout') when a company states one. Before adding or keeping a trial, confirm it has not already reported results (company releases, SEC filings, trade press, registry results); if it has, drop it or move it to resolved. Every trial or readout title includes the trial acronym when one exists (registry acronym field, or the sponsor's name for the trial).",
   "items": [
     {
@@ -1041,13 +1041,13 @@
       "area": "RVO",
       "disease": "DME/DR",
       "title": "MK-8748 pivotal phase 2/3 trial vs aflibercept in macular edema after RVO (Merck)",
-      "detail": "Intravitreal MK-8748 vs aflibercept 2 mg in macular edema following retinal vein occlusion (n=1,188); not yet recruiting.",
+      "detail": "Intravitreal MK-8748 vs aflibercept 2 mg in macular edema following retinal vein occlusion (n=1,188); recruiting.",
       "src": "ClinicalTrials.gov NCT07951515",
       "url": "https://clinicaltrials.gov/study/NCT07951515",
       "nct": [
         "NCT07951515"
       ],
-      "confirmed": "2026-11-23"
+      "confirmed": "2026-12-07"
     },
     {
       "id": "darovasertib-optimum11",
@@ -1105,6 +1105,18 @@
         "NCT05844982"
       ],
       "confirmed": "2026-11-09"
+    },
+    {
+      "id": "jyelei-approval",
+      "status": "resolved",
+      "kind": "fda",
+      "disease": "nAMD",
+      "date": "2026-12-04",
+      "outcome": "Approved",
+      "title": "Jyelei (aflibercept-cyyn, AVT06), interchangeable biosimilar to Eylea 2 mg (Alvotech, Teva)",
+      "detail": "FDA approved Alvotech's AVT06 as Jyelei (aflibercept-cyyn), an interchangeable biosimilar to Eylea 2 mg; Teva holds exclusive US commercialization rights.",
+      "src": "Alvotech release (6-K, Dec 4, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001898416/000117184326007899/exh_991.htm"
     },
     {
       "id": "axv101-axis-start",
