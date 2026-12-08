@@ -1,6 +1,96 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "issues": [
+    {
+      "date": "2026-12-08",
+      "top": [
+        {
+          "h": "The House passed the Improving Seniors' Timely Access to Care Act, which would overhaul prior authorization in Medicare Advantage",
+          "url": "https://www.ophthalmologytimes.com/view/house-passes-medicare-advantage-prior-authorization-reform-after-7-year-push-aao-urges-the-senate-to-act",
+          "src": "Ophthalmology Times"
+        },
+        {
+          "h": "Ray Therapeutics reported 12-month phase 1/2 results for RTx-015, an intravitreal optogenetic therapy for advanced retinitis pigmentosa",
+          "url": "https://www.biospace.com/press-releases/ray-therapeutics-announces-positive-phase-1-2-results-for-rtx-015-in-retinitis-pigmentosa",
+          "src": "Ray Therapeutics"
+        },
+        {
+          "h": "A network meta-analysis by mostly Roche/Genentech-affiliated authors found greater CST reductions with faricimab treat-and-extend than with aflibercept 8 mg in DME",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43142516/",
+          "src": "Advances in Therapy"
+        }
+      ],
+      "items": [
+        {
+          "section": "fda",
+          "h": "The House passed the Improving Seniors' Timely Access to Care Act, which would overhaul prior authorization in Medicare Advantage",
+          "url": "https://www.ophthalmologytimes.com/view/house-passes-medicare-advantage-prior-authorization-reform-after-7-year-push-aao-urges-the-senate-to-act",
+          "src": "Ophthalmology Times",
+          "ctx": "The bill (H.R. 3514) would require Medicare Advantage plans to use a standardized electronic prior authorization system and to publicly report approval, denial and appeal data, and if enacted it would apply to plan years beginning January 1, 2029. It now goes to the Senate, where the companion bill is S. 1816.",
+          "tag": "Coverage",
+          "lead": true
+        },
+        {
+          "section": "industry",
+          "h": "Ray Therapeutics reported 12-month phase 1/2 results for RTx-015, an intravitreal optogenetic therapy for advanced retinitis pigmentosa",
+          "url": "https://www.biospace.com/press-releases/ray-therapeutics-announces-positive-phase-1-2-results-for-rtx-015-in-retinitis-pigmentosa",
+          "src": "Ray Therapeutics",
+          "ctx": "In nine adults across three dose levels (single intravitreal injection in one eye, open-label), the company reported substantial visual field improvements at all doses and improved low-luminance visual acuity, sustained at 12 months, without disclosing effect sizes; it has initiated PERCEPT, a randomized, sham-controlled phase 2/3 trial of about 60 adults.",
+          "tag": "IRD"
+        },
+        {
+          "section": "research",
+          "h": "A network meta-analysis by mostly Roche/Genentech-affiliated authors found greater CST reductions with faricimab treat-and-extend than with aflibercept 8 mg in DME",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43142516/",
+          "src": "Advances in Therapy",
+          "ctx": "Across 22 RCTs, the 1-year CST mean difference for faricimab T&E versus aflibercept 8 mg Q12W was -32.6 µm (95% CrI, -64.3 to -0.8) and versus Q16W was -39.7 µm (95% CrI, -71.6 to -7.2), based on indirect comparisons.",
+          "tag": "DME"
+        },
+        {
+          "section": "research",
+          "h": "Few ROP eyes with persistent avascular retina after anti-VEGF monotherapy developed retinal detachment over long-term follow-up",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43143139/",
+          "src": "J AAPOS",
+          "ctx": "In a single-center retrospective cohort of 226 eyes in larger, more mature infants followed for an average of 6.7 years, 2.2% (5/226) developed RD at an average age of 10 years, and 15.9% received late prophylactic laser for lattice degeneration.",
+          "tag": "Peds"
+        },
+        {
+          "section": "research",
+          "h": "PED thickness increased in every eye at recurrence of type 1 MNV during treat-and-extend anti-VEGF therapy in a small case series",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43144764/",
+          "src": "AJO",
+          "ctx": "Among 21 eyes, median PED thickness rose from 150 to 185 µm at recurrence, and 9 eyes (42.9%) showed PED-only recurrence without intraretinal or subretinal fluid; the authors note larger prospective studies are needed.",
+          "tag": "nAMD"
+        },
+        {
+          "section": "research",
+          "h": "Fundus autofluorescence phenotype was associated with visual acuity in a large Indian cohort with clinically diagnosed vitelliform macular dystrophy",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43149770/",
+          "src": "Graefe's Archive",
+          "ctx": "In 733 eyes of 367 patients, hypoautofluorescent type 4 eyes had poorer acuity, and CNVM was documented in 71 of 587 eyes (12.1%) at final review; molecular testing was available in only 4.6% of patients.",
+          "tag": "IRD"
+        }
+      ],
+      "lead": {
+        "section": "fda",
+        "h": "The House passed the Improving Seniors' Timely Access to Care Act, which would overhaul prior authorization in Medicare Advantage",
+        "url": "https://www.ophthalmologytimes.com/view/house-passes-medicare-advantage-prior-authorization-reform-after-7-year-push-aao-urges-the-senate-to-act",
+        "src": "Ophthalmology Times",
+        "ctx": "The bill (H.R. 3514) would require Medicare Advantage plans to use a standardized electronic prior authorization system and to publicly report approval, denial and appeal data, and if enacted it would apply to plan years beginning January 1, 2029. It now goes to the Senate, where the companion bill is S. 1816.",
+        "tag": "Coverage",
+        "why": "Medicare Advantage plans often require prior authorization for intravitreal anti-VEGF injections, so the bill, if it becomes law, would change how those requests are submitted and reported, though not before 2029."
+      },
+      "numbers": [
+        {
+          "big": "2.2%",
+          "label": "Share of 226 ROP eyes with persistent avascular retina after anti-VEGF monotherapy that developed retinal detachment."
+        },
+        {
+          "big": "42.9%",
+          "label": "Share of 21 type 1 MNV eyes whose recurrence showed PED thickening without intraretinal or subretinal fluid."
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "top": [
