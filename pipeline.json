@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "note": "Only add dates from company releases, SEC filings, FDA or EMA (trade press only when it reports the primary source). 'confirmed' is the date of the source that last stated the timing. 'date' is set only for an exact day; 'when' is what the source says. Trials: industry-sponsored phase 3 and pivotal phase 2/3 retina trials that are recruiting or active, plus large network trials (DRCR/Jaeb and major multicenter academic studies). 'kind': 'trial' entries are dated by the estimated primary completion on ClinicalTrials.gov; replace with company readout guidance ('kind': 'readout') when a company states one. Before adding or keeping a trial, confirm it has not already reported results (company releases, SEC filings, trade press, registry results); if it has, drop it or move it to resolved. Every trial or readout title includes the trial acronym when one exists (registry acronym field, or the sponsor's name for the trial).",
   "items": [
     {
@@ -679,13 +679,13 @@
       "area": "RP · Gene therapy",
       "disease": "IRD",
       "title": "OCU400 liMeliGhT phase 3 topline in retinitis pigmentosa (Ocugen)",
-      "detail": "Subretinal modifier gene therapy vs untreated control (n=140, enrollment complete); rolling BLA tied to this readout.",
-      "src": "Ocugen Q2 2026 release (Aug 6, 2026)",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001372299/000110465926091691/tm2622368d1_ex99-1.htm",
+      "detail": "Subretinal modifier gene therapy vs untreated control (n=140; enrollment complete per ClinicalTrials.gov); Ocugen plans to submit a BLA to the FDA in 2Q 2027.",
+      "src": "Ocugen release (Dec 7, 2026)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416197/0/en/ocugen-receives-full-approval-under-the-bahamas-longevity-and-regenerative-therapies-act-to-supply-ocu400-for-treatment-of-retinitis-pigmentosa-patients.html",
       "nct": [
         "NCT06388200"
       ],
-      "confirmed": "2026-10-26"
+      "confirmed": "2026-12-07"
     },
     {
       "id": "ocu410st-gardian3",
