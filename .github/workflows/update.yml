@@ -7,12 +7,21 @@ on:
     - cron: "7,27,47 11-14 * * 1-5"
     - cron: "23 17,20,23 * * 1-5"
   workflow_dispatch:
+    inputs:
+      wait_for:
+        description: "Issue date (YYYY-MM-DD) to wait for in the Buttondown feed; blank = single check"
+        required: false
+        default: ""
   push:
     branches: [main]
     paths: [pipeline.json]
 
 permissions:
   contents: write
+
+concurrency:
+  group: update-issues
+  cancel-in-progress: false
 
 jobs:
   update:
@@ -23,7 +32,25 @@ jobs:
         with:
           python-version: "3.12"
       - name: Pull sent issues from the Buttondown feed
-        run: python scripts/update_issues.py
+        env:
+          WAIT_FOR: ${{ github.event.inputs.wait_for }}
+        run: |
+          if [ -z "$WAIT_FOR" ]; then
+            python scripts/update_issues.py
+            exit 0
+          fi
+          # Started right after the send: Buttondown can take a few minutes to publish
+          # the issue to its feed, so poll for up to 30 minutes.
+          for i in $(seq 1 30); do
+            python scripts/update_issues.py || echo "Feed fetch failed (attempt $i)."
+            if grep -q "\"date\": \"$WAIT_FOR\"" issues.json; then
+              echo "Found $WAIT_FOR in the feed."
+              exit 0
+            fi
+            echo "$WAIT_FOR not in the feed yet (attempt $i); waiting 60 s."
+            sleep 60
+          done
+          echo "::warning::$WAIT_FOR never appeared in the feed within 30 minutes."
       - name: Rebuild the pipeline calendar file
         run: python scripts/build_ics.py
       - name: Commit if changed
@@ -36,5 +63,6 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add issues.json pipeline.ics
             git commit -m "Update issues and pipeline calendar"
+            git pull --rebase origin main
             git push
           fi
