@@ -1,6 +1,80 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "issues": [
+    {
+      "date": "2026-12-09",
+      "top": [
+        {
+          "h": "FDA grants Fast Track designation to Ocular Therapeutix's Axpaxli (OTX-TKI) for wet AMD, and the company has begun a rolling NDA submission",
+          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417066/0/en/ocular-therapeutix-announces-fda-fast-track-designation-and-initiation-of-nda-submission-process-for-axpaxli-in-wet-amd.html",
+          "src": "Ocular Therapeutix press release"
+        },
+        {
+          "h": "Macrocavitations on OCT were associated with lower retinal sensitivity than microcavitations in a post hoc analysis of the phase 3 NTMT-03-A trial",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43152009/",
+          "src": "Ophthalmology Science (PubMed)"
+        },
+        {
+          "h": "Ocugen says a Bahamas regulatory board has granted full approval to supply OCU400 to eligible retinitis pigmentosa patients through an expanded access program",
+          "url": "https://www.globenewswire.com/news-release/2026/12/07/3416197/0/en/ocugen-receives-full-approval-under-the-bahamas-longevity-and-regenerative-therapies-act-to-supply-ocu400-for-treatment-of-retinitis-pigmentosa-patients.html",
+          "src": "Ocugen press release"
+        }
+      ],
+      "items": [
+        {
+          "section": "fda",
+          "h": "FDA grants Fast Track designation to Ocular Therapeutix's Axpaxli (OTX-TKI) for wet AMD, and the company has begun a rolling NDA submission",
+          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417066/0/en/ocular-therapeutix-announces-fda-fast-track-designation-and-initiation-of-nda-submission-process-for-axpaxli-in-wet-amd.html",
+          "src": "Ocular Therapeutix press release",
+          "ctx": "Ocular Therapeutix plans to seek approval under the 505(b)(2) pathway based on SOL-1 efficacy and safety through Week 52, interim SOL-R Week 52 safety data, and confirmatory evidence. The release gives no target date for completing the NDA and reports no SOL-R efficacy results.",
+          "tag": "nAMD",
+          "lead": true
+        },
+        {
+          "section": "research",
+          "h": "Macrocavitations on OCT were associated with lower retinal sensitivity than microcavitations in a post hoc analysis of the phase 3 NTMT-03-A trial",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43152009/",
+          "src": "Ophthalmology Science (PubMed)",
+          "ctx": "Across 105 eyes, cavitation subtype (β = −2.41 dB) and complete ellipsoid zone disruption (β = −8.69 dB) were independently associated with reduced pointwise sensitivity, and 58.7% of microcavitations lay outside the MacTel zone.",
+          "tag": "MacTel"
+        },
+        {
+          "section": "industry",
+          "h": "Ocugen says a Bahamas regulatory board has granted full approval to supply OCU400 to eligible retinitis pigmentosa patients through an expanded access program",
+          "url": "https://www.globenewswire.com/news-release/2026/12/07/3416197/0/en/ocugen-receives-full-approval-under-the-bahamas-longevity-and-regenerative-therapies-act-to-supply-ocu400-for-treatment-of-retinitis-pigmentosa-patients.html",
+          "src": "Ocugen press release",
+          "ctx": "The company expects phase 3 topline data in 1Q 2027 and plans to submit a BLA to the FDA in 2Q 2027.",
+          "tag": "IRD"
+        },
+        {
+          "section": "research",
+          "h": "A stage 2 ROP ridge height of 289 μm or more on ultra-widefield OCT had 95% sensitivity and 67% specificity for progression to stage 3 in a single-center case-control study",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43151697/",
+          "src": "Ophthalmology Science (PubMed)",
+          "ctx": "Mean stage 2 ridge height was 282.6 μm in the 15 neonates who peaked at stage 2 and 366.7 μm in the 20 who progressed to stage 3 (P < .001)",
+          "tag": "ROP"
+        }
+      ],
+      "lead": {
+        "section": "fda",
+        "h": "FDA grants Fast Track designation to Ocular Therapeutix's Axpaxli (OTX-TKI) for wet AMD, and the company has begun a rolling NDA submission",
+        "url": "https://www.globenewswire.com/news-release/2026/12/08/3417066/0/en/ocular-therapeutix-announces-fda-fast-track-designation-and-initiation-of-nda-submission-process-for-axpaxli-in-wet-amd.html",
+        "src": "Ocular Therapeutix press release",
+        "ctx": "Ocular Therapeutix plans to seek approval under the 505(b)(2) pathway based on SOL-1 efficacy and safety through Week 52, interim SOL-R Week 52 safety data, and confirmatory evidence. The release gives no target date for completing the NDA and reports no SOL-R efficacy results.",
+        "tag": "nAMD",
+        "why": "The filing brings an intravitreal TKI for wet AMD closer to FDA review, though it rests on SOL-1, and efficacy results from the noninferiority SOL-R trial have not yet been reported."
+      },
+      "numbers": [
+        {
+          "big": "289 μm",
+          "label": "Maximum stage 2 ROP ridge height at or above which the study found 95% sensitivity and 67% specificity for progression to stage 3."
+        },
+        {
+          "big": "58.7%",
+          "label": "Share of MacTel microcavitations lying outside the MacTel zone."
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "top": [
