@@ -1,6 +1,80 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "issues": [
+    {
+      "date": "2026-12-10",
+      "top": [
+        {
+          "h": "AAVantgarde reported visual gains sustained for up to two years with its dual-AAV gene therapy AAVB-081 in Usher syndrome type 1B",
+          "url": "https://www.globenewswire.com/news-release/2026/12/09/3418098/0/en/aavantgarde-reports-clinical-poc-for-dual-aav-gene-therapy-aavb-081-in-usher-syndrome-type-1b-with-visual-improvements-sustained-for-up-to-two-years.html",
+          "src": "AAVantgarde (GlobeNewswire)"
+        },
+        {
+          "h": "Pars plana vitrectomy was associated with fewer retinal complications than anterior vitrectomy during Yamane intrascleral haptic fixation in high-risk eyes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43159649/",
+          "src": "Retina"
+        },
+        {
+          "h": "Streptococcal endophthalmitis cases rose over 25 years at one tertiary center, while every tested isolate remained susceptible to vancomycin",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43159612/",
+          "src": "Retina"
+        }
+      ],
+      "items": [
+        {
+          "section": "industry",
+          "h": "AAVantgarde reported visual gains sustained for up to two years with its dual-AAV gene therapy AAVB-081 in Usher syndrome type 1B",
+          "url": "https://www.globenewswire.com/news-release/2026/12/09/3418098/0/en/aavantgarde-reports-clinical-poc-for-dual-aav-gene-therapy-aavb-081-in-usher-syndrome-type-1b-with-visual-improvements-sustained-for-up-to-two-years.html",
+          "src": "AAVantgarde (GlobeNewswire)",
+          "ctx": "In the open-label phase 1/2 LUCE-1 study, which enrolled 15 adults across three dose levels, 7 of the 12 low- and medium-dose participants gained at least 5 BCVA letters and 4 gained at least 15 low-luminance visual acuity letters with longer follow-up. The company reported no serious adverse events or dose-limiting toxicities, and ocular inflammation was transient and responded to corticosteroids.",
+          "tag": "IRD",
+          "lead": true
+        },
+        {
+          "section": "research",
+          "h": "Pars plana vitrectomy was associated with fewer retinal complications than anterior vitrectomy during Yamane intrascleral haptic fixation in high-risk eyes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43159649/",
+          "src": "Retina",
+          "ctx": "In a retrospective multicenter study of 146 eyes with traumatic lens or IOL dislocation or aphakia with vitreous loss, retinal detachment occurred in 10.6% of eyes after anterior vitrectomy versus 0% after PPV and reoperation in 21.2% versus 3.8%, with similar visual improvement.",
+          "tag": "Surgery"
+        },
+        {
+          "section": "research",
+          "h": "Streptococcal endophthalmitis cases rose over 25 years at one tertiary center, while every tested isolate remained susceptible to vancomycin",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43159612/",
+          "src": "Retina",
+          "ctx": "Among 49 culture-positive eyes from 2020 to mid-2025, post-glaucoma surgery was the most common setting (34.7%), only 12.2% reached 20/150 or better, and vitrectomy was associated with better acuity.",
+          "tag": "Endophthalmitis"
+        },
+        {
+          "section": "research",
+          "h": "Inverted ILM flap and ILM peeling closed highly myopic macular holes at similar rates but with different closure phenotypes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43159647/",
+          "src": "Retina",
+          "ctx": "In a retrospective cohort of 188 highly myopic eyes with an overall closure rate of 97.3%, the inverted flap (OR 5.91) and greater staphyloma severity (OR 3.02 per grade) independently predicted Type 2 closure, which the authors tied to reduced outer retinal restoration.",
+          "tag": "Surgery"
+        }
+      ],
+      "lead": {
+        "section": "industry",
+        "h": "AAVantgarde reported visual gains sustained for up to two years with its dual-AAV gene therapy AAVB-081 in Usher syndrome type 1B",
+        "url": "https://www.globenewswire.com/news-release/2026/12/09/3418098/0/en/aavantgarde-reports-clinical-poc-for-dual-aav-gene-therapy-aavb-081-in-usher-syndrome-type-1b-with-visual-improvements-sustained-for-up-to-two-years.html",
+        "src": "AAVantgarde (GlobeNewswire)",
+        "ctx": "In the open-label phase 1/2 LUCE-1 study, which enrolled 15 adults across three dose levels, 7 of the 12 low- and medium-dose participants gained at least 5 BCVA letters and 4 gained at least 15 low-luminance visual acuity letters with longer follow-up. The company reported no serious adverse events or dose-limiting toxicities, and ocular inflammation was transient and responded to corticosteroids.",
+        "tag": "IRD",
+        "why": "The data are an early, uncontrolled signal that dual-AAV delivery of MYO7A can improve vision in Usher 1B retinitis pigmentosa, but the efficacy results come from 12 participants in an open-label study with no control group."
+      },
+      "numbers": [
+        {
+          "big": "10.6%",
+          "label": "Rate of retinal detachment after anterior vitrectomy during Yamane fixation, versus 0% after pars plana vitrectomy."
+        },
+        {
+          "big": "100%",
+          "label": "Share of tested streptococcal endophthalmitis isolates (46 of 46) susceptible to vancomycin."
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "top": [
