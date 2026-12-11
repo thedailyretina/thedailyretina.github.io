@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "note": "Only add dates from company releases, SEC filings, FDA or EMA (trade press only when it reports the primary source). 'confirmed' is the date of the source that last stated the timing. 'date' is set only for an exact day; 'when' is what the source says. Trials: industry-sponsored phase 3 and pivotal phase 2/3 retina trials that are recruiting or active, plus large network trials (DRCR/Jaeb and major multicenter academic studies). 'kind': 'trial' entries are dated by the estimated primary completion on ClinicalTrials.gov; replace with company readout guidance ('kind': 'readout') when a company states one. Before adding or keeping a trial, confirm it has not already reported results (company releases, SEC filings, trade press, registry results); if it has, drop it or move it to resolved. Every trial or readout title includes the trial acronym when one exists (registry acronym field, or the sponsor's name for the trial).",
   "items": [
     {
@@ -1105,6 +1105,21 @@
         "NCT05844982"
       ],
       "confirmed": "2026-11-09"
+    },
+    {
+      "id": "pst611-ct2a-start",
+      "status": "resolved",
+      "kind": "start",
+      "disease": "GA",
+      "date": "2026-12-09",
+      "outcome": "First patients treated",
+      "title": "PST-611 PST-611-CT2a phase 2a trial in GA (PulseSight Therapeutics)",
+      "detail": "PulseSight Therapeutics treated the first two patients in its phase 2a PST-611-CT2a trial of PST-611, a therapy encoding transferrin, in geographic atrophy; the trial plans to enroll up to 24 patients at three sites in France.",
+      "src": "PulseSight Therapeutics release",
+      "url": "https://pulsesight.com/2026/12/09/pulsesight-therapeutics-announces-first-patients-treated-in-the-phase-iia-clinical-trial-of-pst-611-for-dry-amd-geographic-atrophy/",
+      "nct": [
+        "NCT07705568"
+      ]
     },
     {
       "id": "jyelei-approval",
