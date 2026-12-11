@@ -1,6 +1,104 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "issues": [
+    {
+      "date": "2026-12-11",
+      "top": [
+        {
+          "h": "Anti-VEGF and laser for ROP were associated with similar risks for most neurodevelopmental outcomes in a large target trial emulation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43166801/",
+          "src": "Ophthalmology"
+        },
+        {
+          "h": "FDA classifies home monitoring ophthalmic imaging devices into class II, creating a 510(k) pathway for future devices of this type",
+          "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24981/medical-devices-ophthalmic-devices-classification-of-the-home-monitoring-ophthalmic-imaging-device",
+          "src": "Federal Register"
+        },
+        {
+          "h": "Retinal arterial macroaneurysms preceded a diagnosis of biopsy-confirmed systemic sarcoidosis in a 10-patient series, often without typical risk factors",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43159605/",
+          "src": "Retina"
+        }
+      ],
+      "items": [
+        {
+          "section": "research",
+          "h": "Anti-VEGF and laser for ROP were associated with similar risks for most neurodevelopmental outcomes in a large target trial emulation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43166801/",
+          "src": "Ophthalmology",
+          "ctx": "In a TriNetX cohort of 1,224 propensity-matched infants per group, hazard ratios for cerebral palsy, cognitive delay, speech delay, ADHD, epilepsy and autism were not significant, while anti-VEGF was modestly associated with a higher hazard of motor delay (20.7% vs 18.4%; HR, 1.20; 95% CI, 1.00-1.44; P = .05). Median follow-up was 2.8 years in the anti-VEGF group and 3.3 years in the laser group.",
+          "tag": "ROP",
+          "lead": true
+        },
+        {
+          "section": "fda",
+          "h": "FDA classifies home monitoring ophthalmic imaging devices into class II, creating a 510(k) pathway for future devices of this type",
+          "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24981/medical-devices-ophthalmic-devices-classification-of-the-home-monitoring-ophthalmic-imaging-device",
+          "src": "Federal Register",
+          "ctx": "The final order codifies the 2024 De Novo grant for Notal Vision's Home Optical Coherence Tomography System at 21 CFR 886.1600, and such devices are not exempt from 510(k) premarket notification.",
+          "tag": "Imaging"
+        },
+        {
+          "section": "research",
+          "h": "Retinal arterial macroaneurysms preceded a diagnosis of biopsy-confirmed systemic sarcoidosis in a 10-patient series, often without typical risk factors",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43159605/",
+          "src": "Retina",
+          "ctx": "Only 1 patient had systemic hypertension or diabetes, 4 had no other sign of intraocular inflammation at presentation, and screening prompted by the eye evaluation found cardiac sarcoidosis in 2, who received implantable cardioverter-defibrillators.",
+          "tag": "Uveitis"
+        },
+        {
+          "section": "industry",
+          "h": "PulseSight treated the first two patients in its phase 2a trial of PST-611, a nonviral plasmid-based therapy encoding transferrin, for geographic atrophy",
+          "url": "https://pulsesight.com/2026/12/09/pulsesight-therapeutics-announces-first-patients-treated-in-the-phase-iia-clinical-trial-of-pst-611-for-dry-amd-geographic-atrophy/",
+          "src": "PulseSight",
+          "ctx": "The trial plans to enroll up to 24 patients at three sites in France, who will receive up to three doses over 12 months, with a first efficacy data review expected in 2027 and final results in 2028.",
+          "tag": "GA"
+        },
+        {
+          "section": "research",
+          "h": "Venous overcrossing at the occlusion site was more common in BRVO eyes with vitreous hemorrhage than in major BRVO eyes without it",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43167424/",
+          "src": "Graefe's Archive",
+          "ctx": "In a retrospective swept-source OCTA study, venous overcrossing was present in 23 of 30 eyes with vitreous hemorrhage versus 56 of 106 reference eyes (77% vs 53%; P = .020)",
+          "tag": "RVO"
+        },
+        {
+          "section": "research",
+          "h": "Suprachoroidal HER2-specific CAR-T cells eradicated intraocular uveal melanoma in mouse models while preserving ocular structure",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43161056/",
+          "src": "British Journal of Ophthalmology",
+          "ctx": "In the preclinical study, CAR-T cells built with the FRP5 single-chain variable fragment showed better proliferation and persistence than 4D5-based cells, and HER2-specific CAR-NK cells also showed antitumor activity.",
+          "tag": "Oncology"
+        },
+        {
+          "section": "research",
+          "h": "JAMA Ophthalmology published an article on eligibility criteria, participant demographics and exclusion risk in diabetic macular edema trials",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43165198/",
+          "src": "JAMA Ophthalmology",
+          "ctx": "The abstract is not yet publicly available; the findings will be covered in a future issue once it is.",
+          "tag": "DME"
+        }
+      ],
+      "lead": {
+        "section": "research",
+        "h": "Anti-VEGF and laser for ROP were associated with similar risks for most neurodevelopmental outcomes in a large target trial emulation",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43166801/",
+        "src": "Ophthalmology",
+        "ctx": "In a TriNetX cohort of 1,224 propensity-matched infants per group, hazard ratios for cerebral palsy, cognitive delay, speech delay, ADHD, epilepsy and autism were not significant, while anti-VEGF was modestly associated with a higher hazard of motor delay (20.7% vs 18.4%; HR, 1.20; 95% CI, 1.00-1.44; P = .05). Median follow-up was 2.8 years in the anti-VEGF group and 3.3 years in the laser group.",
+        "tag": "ROP",
+        "why": "The retrospective EHR data do not show a broad neurodevelopmental difference between anti-VEGF and laser for ROP, though the borderline motor-delay signal and median follow-up of about 3 years mean the question is not settled."
+      },
+      "numbers": [
+        {
+          "big": "1,224",
+          "label": "Propensity-matched infants in each treatment group in the anti-VEGF vs laser ROP neurodevelopment study."
+        },
+        {
+          "big": "2",
+          "label": "Patients in the 10-patient macroaneurysm series found to have cardiac sarcoidosis on screening prompted by the eye evaluation."
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "top": [
