@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "note": "Only add dates from company releases, SEC filings, FDA or EMA (trade press only when it reports the primary source). 'confirmed' is the date of the source that last stated the timing. 'date' is set only for an exact day; 'when' is what the source says. Trials: industry-sponsored phase 3 and pivotal phase 2/3 retina trials that are recruiting or active, plus large network trials (DRCR/Jaeb and major multicenter academic studies). 'kind': 'trial' entries are dated by the estimated primary completion on ClinicalTrials.gov; replace with company readout guidance ('kind': 'readout') when a company states one. Before adding or keeping a trial, confirm it has not already reported results (company releases, SEC filings, trade press, registry results); if it has, drop it or move it to resolved. Every trial or readout title includes the trial acronym when one exists (registry acronym field, or the sponsor's name for the trial).",
   "items": [
     {
@@ -258,14 +258,14 @@
       "area": "nAMD",
       "disease": "nAMD",
       "title": "OLN324 MOJAVE and SAHARA phase 3 trials in nAMD (Ollin Biosciences)",
-      "detail": "Two trials: vs aflibercept (n=500) and monthly vs ranibizumab (n=400); not yet recruiting.",
+      "detail": "Two trials: vs aflibercept (n=500) and monthly vs ranibizumab (n=400); recruiting.",
       "src": "ClinicalTrials.gov NCT07816315",
       "url": "https://clinicaltrials.gov/study/NCT07816315",
       "nct": [
         "NCT07816315",
         "NCT07816289"
       ],
-      "confirmed": "2026-10-26"
+      "confirmed": "2026-12-14"
     },
     {
       "id": "abp938-namd",
@@ -412,14 +412,14 @@
       "area": "DME",
       "disease": "DME/DR",
       "title": "OLN324 ATACAMA and GOBI phase 3 trials in DME (Ollin Biosciences)",
-      "detail": "Two trials vs aflibercept (n=450 each); not yet recruiting.",
+      "detail": "Two trials vs aflibercept (n=450 each); GOBI recruiting, ATACAMA not yet recruiting.",
       "src": "ClinicalTrials.gov NCT07841899",
       "url": "https://clinicaltrials.gov/study/NCT07841899",
       "nct": [
         "NCT07841899",
         "NCT07842016"
       ],
-      "confirmed": "2026-10-26"
+      "confirmed": "2026-12-14"
     },
     {
       "id": "remigromig-dme2",
@@ -633,21 +633,21 @@
     {
       "id": "elamipretide-renew",
       "status": "upcoming",
-      "kind": "trial",
-      "group": "Q3 2027",
-      "sort": "2027-08-01",
+      "kind": "readout",
+      "group": "Coming up",
+      "sort": "2026-11-24",
       "date": null,
-      "when": "Est. Aug 2027",
+      "when": "Late 2027",
       "area": "Dry AMD",
       "disease": "GA",
-      "title": "Elamipretide ReNEW phase 3 in dry AMD (Stealth BioTherapeutics)",
-      "detail": "Subcutaneous elamipretide vs placebo (n=313); active, not recruiting.",
-      "src": "ClinicalTrials.gov NCT06373731",
-      "url": "https://clinicaltrials.gov/study/NCT06373731",
+      "title": "Elamipretide ReNEW phase 3 topline in dry AMD (Mighty Therapeutics, formerly Stealth BioTherapeutics)",
+      "detail": "Subcutaneous elamipretide vs placebo (n=313); the trial is fully enrolled, with data expected late 2027.",
+      "src": "Mighty Therapeutics release (Nov 24, 2026)",
+      "url": "https://mightytx.com/mighty-therapeutics-announces-first-participant-dosed-in-pediatric-pharmacokinetic-study-of-elamipretide-in-barth-syndrome/",
       "nct": [
         "NCT06373731"
       ],
-      "confirmed": "2026-10-26"
+      "confirmed": "2026-11-24"
     },
     {
       "id": "ocu410-ga",
