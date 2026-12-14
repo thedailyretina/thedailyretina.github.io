@@ -1,6 +1,88 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "issues": [
+    {
+      "date": "2026-12-14",
+      "top": [
+        {
+          "h": "Primary laser and anti-VEGF with deferred laser for ROP had similar long-term visual, refractive and structural outcomes in a matched cohort",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43173235/",
+          "src": "Eye (PubMed)"
+        },
+        {
+          "h": "AcuSurgical said its two-armed Luca robot was used in what it called the world's first complete epiretinal membrane peel performed with a bimanual telemanipulated robot",
+          "url": "https://acusurgical.com/press-release/",
+          "src": "AcuSurgical"
+        },
+        {
+          "h": "Large language models were more likely to recommend monitoring over active treatment for retinal conditions when vignettes described advanced dementia, bed-bound status or moderate-to-severe systemic comorbidity",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43180420/",
+          "src": "Eye (PubMed)"
+        }
+      ],
+      "items": [
+        {
+          "section": "research",
+          "h": "Primary laser and anti-VEGF with deferred laser for ROP had similar long-term visual, refractive and structural outcomes in a matched cohort",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43173235/",
+          "src": "Eye (PubMed)",
+          "ctx": "In 70 eyes per group matched on birth weight and gestational age, spherical equivalent at 2, 4 and 6 years, final visual acuity, and rates of retinal detachment, strabismus and amblyopia did not differ, even though zone 1 disease was more common in the anti-VEGF group (41% vs 2.9%). Developmental delay (59% vs 38%) and necrotizing enterocolitis (44% vs 14%) were also more common in the anti-VEGF group.",
+          "tag": "ROP",
+          "lead": true
+        },
+        {
+          "section": "industry",
+          "h": "AcuSurgical said its two-armed Luca robot was used in what it called the world's first complete epiretinal membrane peel performed with a bimanual telemanipulated robot",
+          "url": "https://acusurgical.com/press-release/",
+          "src": "AcuSurgical",
+          "ctx": "In the company's second clinical study, the system handled all intraocular steps from vitrectomy through membrane peeling to final retinal inspection; the device is investigational and is not CE-marked or FDA-cleared.",
+          "tag": "Surgery"
+        },
+        {
+          "section": "research",
+          "h": "Large language models were more likely to recommend monitoring over active treatment for retinal conditions when vignettes described advanced dementia, bed-bound status or moderate-to-severe systemic comorbidity",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43180420/",
+          "src": "Eye (PubMed)",
+          "ctx": "Across 67,200 recommendations from four models on 10 retinal vignettes, severe comorbidity was associated with greater odds of monitoring versus active treatment (OR, 2.65; 95% CI, 2.47-2.85), and four-pathway agreement was limited (Fleiss κ = 0.347)",
+          "tag": "AI"
+        },
+        {
+          "section": "research",
+          "h": "Triglyceride-glucose composite indices that incorporate body size were modestly associated with incident AMD in UK Biobank, while the TyG index alone was not",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43172923/",
+          "src": "BJO (PubMed)",
+          "ctx": "Among 317,583 participants aged 50 years or older, 8,054 developed AMD; top- versus bottom-quartile HRs were 1.13 for TyG-BMI, 1.14 for TyG-WC and 1.14 for TyG-WHtR, whereas the TG/HDL-C ratio was inversely associated with AMD (HR, 0.90; 95% CI, 0.84-0.96)",
+          "tag": "AMD"
+        },
+        {
+          "section": "research",
+          "h": "Infectious uveitis carried higher 3-year rates of vitrectomy and mortality than noninfectious uveitis in a 19-year Taiwanese multicenter cohort",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43167372/",
+          "src": "Eye (PubMed)",
+          "ctx": "Among 12,112 patients, 3-year vitrectomy rates were 5.8% vs 3.3% and mortality was 5.1% vs 2.7% for infectious vs noninfectious uveitis, and mean worse-eye BCVA at 3 years improved from 1.13 logMAR in 2004-2007 to 0.84 logMAR in 2020-2022.",
+          "tag": "Uveitis"
+        }
+      ],
+      "lead": {
+        "section": "research",
+        "h": "Primary laser and anti-VEGF with deferred laser for ROP had similar long-term visual, refractive and structural outcomes in a matched cohort",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43173235/",
+        "src": "Eye (PubMed)",
+        "ctx": "In 70 eyes per group matched on birth weight and gestational age, spherical equivalent at 2, 4 and 6 years, final visual acuity, and rates of retinal detachment, strabismus and amblyopia did not differ, even though zone 1 disease was more common in the anti-VEGF group (41% vs 2.9%). Developmental delay (59% vs 38%) and necrotizing enterocolitis (44% vs 14%) were also more common in the anti-VEGF group.",
+        "tag": "ROP",
+        "why": "The retrospective data suggest that anti-VEGF followed by deferred laser for peripheral avascular retina was not associated with worse visual, refractive or structural outcomes than primary laser, although the groups differed in disease zone and systemic comorbidity."
+      },
+      "numbers": [
+        {
+          "big": "67,200",
+          "label": "LLM recommendations analyzed across four models and 10 retinal vignettes."
+        },
+        {
+          "big": "317,583",
+          "label": "UK Biobank participants aged 50 or older in the triglyceride-glucose index and AMD study."
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "top": [
