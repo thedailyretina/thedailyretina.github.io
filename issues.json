@@ -1,6 +1,88 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "issues": [
+    {
+      "date": "2026-12-15",
+      "top": [
+        {
+          "h": "EyePoint's two pivotal phase 3 trials of the vorolanib insert Duravyu in DME will continue unchanged after an interim safety review",
+          "url": "https://www.globenewswire.com/news-release/2026/12/14/3420558/0/en/eyepoint-announces-positive-dsmc-recommendation-for-pivotal-phase-3-trials-of-duravyu-in-diabetic-macular-edema-dme.html",
+          "src": "EyePoint"
+        },
+        {
+          "h": "Higher baseline IOP and systolic blood pressure, male sex and younger age were associated with IOP elevation after the dexamethasone implant in a secondary analysis of the phase 3 MEAD trials",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43184026/",
+          "src": "Retina"
+        },
+        {
+          "h": "Greater neighborhood socioeconomic disadvantage was associated with higher odds of failed macular hole repair in a single-center cohort",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43184038/",
+          "src": "Retina"
+        }
+      ],
+      "items": [
+        {
+          "section": "industry",
+          "h": "EyePoint's two pivotal phase 3 trials of the vorolanib insert Duravyu in DME will continue unchanged after an interim safety review",
+          "url": "https://www.globenewswire.com/news-release/2026/12/14/3420558/0/en/eyepoint-announces-positive-dsmc-recommendation-for-pivotal-phase-3-trials-of-duravyu-in-diabetic-macular-edema-dme.html",
+          "src": "EyePoint",
+          "ctx": "An independent data safety monitoring committee completed a scheduled review of the COMO and CAPRI program, which enrolled 551 patients randomized 1:1 to Duravyu 2.7 mg every six months or aflibercept every 8 weeks, and recommended that both trials continue with no protocol modifications; EyePoint said interim masked safety data showed a continued favorable safety profile. No phase 3 efficacy data were reported, and topline data remain expected early in the fourth quarter of 2027.",
+          "tag": "DME",
+          "lead": true
+        },
+        {
+          "section": "research",
+          "h": "Higher baseline IOP and systolic blood pressure, male sex and younger age were associated with IOP elevation after the dexamethasone implant in a secondary analysis of the phase 3 MEAD trials",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43184026/",
+          "src": "Retina",
+          "ctx": "Higher baseline IOP was associated with IOP-lowering medication use at any visit (OR, 1.20; 95% CI, 1.08-1.33) and male sex with at least one IOP of 30 mm Hg or higher (OR, 2.37; 95% CI, 1.12-5.02), while prior intravitreal steroid exposure was associated with lower odds of IOP medication use (OR, 0.43; 95% CI, 0.20-0.90)",
+          "tag": "DME"
+        },
+        {
+          "section": "research",
+          "h": "Greater neighborhood socioeconomic disadvantage was associated with higher odds of failed macular hole repair in a single-center cohort",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43184038/",
+          "src": "Retina",
+          "ctx": "Among 184 eyes with 92.4% single-operation anatomic success, each 20-point increase in the Area Deprivation Index was associated with 10% higher adjusted odds of failure (OR, 1.10; 95% CI, 1.03-1.19), and the most disadvantaged quartile less often reached 20/40 or better than the least disadvantaged (34.8% vs 65.2%)",
+          "tag": "Surgery"
+        },
+        {
+          "section": "research",
+          "h": "OCT angiography detected macular neovascularization with 81.0% sensitivity and 84.8% specificity against dye angiography in an unselected retinal referral cohort",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43186816/",
+          "src": "Ophthalmology Retina",
+          "ctx": "In 151 eyes (105 with neovascular AMD and 46 with other macular disease), detection was lower for smaller lesions and ranged from 100% for mixed type 1 and 2 lesions to 59% for sub-RPE type 1 lesions.",
+          "tag": "Imaging"
+        },
+        {
+          "section": "research",
+          "h": "A bounded Gompertz growth model fit and forecast geographic atrophy enlargement better than linear and effective-radius models in an untreated natural-history cohort",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43184029/",
+          "src": "Retina",
+          "ctx": "In 181 eyes of 121 patients with 1,433 fundus autofluorescence observations, the data supported deceleration of lesion growth in later phases, where the authors say unbounded models may overpredict progression.",
+          "tag": "GA"
+        }
+      ],
+      "lead": {
+        "section": "industry",
+        "h": "EyePoint's two pivotal phase 3 trials of the vorolanib insert Duravyu in DME will continue unchanged after an interim safety review",
+        "url": "https://www.globenewswire.com/news-release/2026/12/14/3420558/0/en/eyepoint-announces-positive-dsmc-recommendation-for-pivotal-phase-3-trials-of-duravyu-in-diabetic-macular-edema-dme.html",
+        "src": "EyePoint",
+        "ctx": "An independent data safety monitoring committee completed a scheduled review of the COMO and CAPRI program, which enrolled 551 patients randomized 1:1 to Duravyu 2.7 mg every six months or aflibercept every 8 weeks, and recommended that both trials continue with no protocol modifications; EyePoint said interim masked safety data showed a continued favorable safety profile. No phase 3 efficacy data were reported, and topline data remain expected early in the fourth quarter of 2027.",
+        "tag": "DME",
+        "why": "The recommendation keeps a twice-yearly sustained-release TKI insert on track as a potential lower-injection-burden option for DME, but it says nothing yet about whether the insert is noninferior to aflibercept on vision."
+      },
+      "numbers": [
+        {
+          "big": "551",
+          "label": "Patients enrolled across the COMO and CAPRI phase 3 trials of the vorolanib insert in DME."
+        },
+        {
+          "big": "81.0%",
+          "label": "Sensitivity of OCT angiography for macular neovascularization against dye angiography."
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "top": [
