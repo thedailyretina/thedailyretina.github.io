@@ -1,6 +1,96 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "issues": [
+    {
+      "date": "2026-12-16",
+      "top": [
+        {
+          "h": "Kodiak's intravitreal KSI-101 (Keyzelody) met its primary and key secondary endpoints in the first 300-patient pivotal cohort of the phase 3 PEAK trial in macular edema secondary to inflammation",
+          "url": "https://www.prnewswire.com/news-releases/keyzelody-ksi-101-meets-primary-and-key-secondary-endpoints-in-phase-3-peak-study-in-patients-with-macular-edema-secondary-to-inflammation-mesi-demonstrating-a-potential-new-intravitreal-biologic-therapy-with-a-fast-and-powe-302967743.html",
+          "src": "Kodiak Sciences"
+        },
+        {
+          "h": "An international Multimodal Imaging in Uveitis taskforce issued consensus guidelines on imaging in acute retinal necrosis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43192765/",
+          "src": "Ophthalmology Retina"
+        },
+        {
+          "h": "Screening asymptomatic outpatients with metastatic breast or lung cancer found no choroidal metastases in a prospective single-center study",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43188103/",
+          "src": "BMC Ophthalmology"
+        }
+      ],
+      "items": [
+        {
+          "section": "industry",
+          "h": "Kodiak's intravitreal KSI-101 (Keyzelody) met its primary and key secondary endpoints in the first 300-patient pivotal cohort of the phase 3 PEAK trial in macular edema secondary to inflammation",
+          "url": "https://www.prnewswire.com/news-releases/keyzelody-ksi-101-meets-primary-and-key-secondary-endpoints-in-phase-3-peak-study-in-patients-with-macular-edema-secondary-to-inflammation-mesi-demonstrating-a-potential-new-intravitreal-biologic-therapy-with-a-fast-and-powe-302967743.html",
+          "src": "Kodiak Sciences",
+          "ctx": "At week 24, mean BCVA gains were 15.2 letters with 5 mg and 12.3 letters with 10 mg vs 2.2 letters with sham, and 57.1% and 51.1% vs 3.9% gained at least 15 letters (P < .0001 for each dose), with no intraocular inflammation adverse events reported. Topline data from a second 600-patient pivotal cohort across PEAK and PINNACLE are expected in the second quarter of 2027.",
+          "tag": "Uveitis",
+          "lead": true
+        },
+        {
+          "section": "guidelines",
+          "h": "An international Multimodal Imaging in Uveitis taskforce issued consensus guidelines on imaging in acute retinal necrosis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43192765/",
+          "src": "Ophthalmology Retina",
+          "ctx": "The experts agreed that active ARN is principally a clinical diagnosis best assessed by dilated fundus examination, with ultra-widefield color photography, fundus autofluorescence, fluorescein angiography and OCT supplementing it, while ICGA and OCTA were considered of limited use.",
+          "tag": "Uveitis"
+        },
+        {
+          "section": "research",
+          "h": "Screening asymptomatic outpatients with metastatic breast or lung cancer found no choroidal metastases in a prospective single-center study",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43188103/",
+          "src": "BMC Ophthalmology",
+          "ctx": "None of 86 screened patients (46 breast, 40 lung; 77.9% had received targeted therapy or immunotherapy) had choroidal metastasis (95% upper confidence limit, 3.4%), fewer than half of eligible survivors attended, and the authors say the findings do not support routine universal screening of asymptomatic outpatients and favor symptom-prompted referral.",
+          "tag": "Oncology"
+        },
+        {
+          "section": "research",
+          "h": "Widefield swept-source OCT angiography identified small, treated and intraretinal neovascular lesions in diabetic retinopathy that leakage-based ultra-widefield FA did not fully characterize",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43184036/",
+          "src": "Retina",
+          "ctx": "In 31 eyes of 18 patients, 16 of 27 (59.3%) OCTA-detected neovascular lesions in treated eyes leaked on FA, and DRSS grading using UWF color photography plus OCTA agreed exactly with grading using UWF color photography plus FA in 90.3% of eyes (κ = 0.88; 95% CI, 0.74-1.00)",
+          "tag": "DR"
+        },
+        {
+          "section": "research",
+          "h": "Ophthalmology Retina published \"Early Hemoglobin A1c Decline and Sight-Threatening Diabetic Retinopathy.\"",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43192767/",
+          "src": "Ophthalmology Retina",
+          "ctx": "The abstract is not yet publicly available; the findings will be covered in a future issue once it is.",
+          "tag": "DR"
+        },
+        {
+          "section": "research",
+          "h": "A systematic review of smartphone-based fundus imaging for ROP screening found consistently high specificity but less consistent sensitivity",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43192766/",
+          "src": "Ophthalmology Retina",
+          "ctx": "Across 11 studies of 627 infants (1,364 eyes), five reported diagnostic accuracy, with sensitivity ranging from 55% to 100% and specificity from 81.5% to 100%; heterogeneity precluded meta-analysis, and the authors support it as an adjunctive screening modality, especially in resource-limited settings.",
+          "tag": "ROP"
+        }
+      ],
+      "lead": {
+        "section": "industry",
+        "h": "Kodiak's intravitreal KSI-101 (Keyzelody) met its primary and key secondary endpoints in the first 300-patient pivotal cohort of the phase 3 PEAK trial in macular edema secondary to inflammation",
+        "url": "https://www.prnewswire.com/news-releases/keyzelody-ksi-101-meets-primary-and-key-secondary-endpoints-in-phase-3-peak-study-in-patients-with-macular-edema-secondary-to-inflammation-mesi-demonstrating-a-potential-new-intravitreal-biologic-therapy-with-a-fast-and-powe-302967743.html",
+        "src": "Kodiak Sciences",
+        "ctx": "At week 24, mean BCVA gains were 15.2 letters with 5 mg and 12.3 letters with 10 mg vs 2.2 letters with sham, and 57.1% and 51.1% vs 3.9% gained at least 15 letters (P < .0001 for each dose), with no intraocular inflammation adverse events reported. Topline data from a second 600-patient pivotal cohort across PEAK and PINNACLE are expected in the second quarter of 2027.",
+        "tag": "Uveitis",
+        "why": "The results put a new intravitreal biologic in line as a potential option for inflammatory macular edema, but they are company-reported topline data from the first pivotal cohort, with the second cohort still to read out."
+      },
+      "numbers": [
+        {
+          "big": "15.2 letters",
+          "label": "Mean BCVA gain at week 24 with KSI-101 5 mg in PEAK, vs 2.2 letters with sham."
+        },
+        {
+          "big": "0 of 86",
+          "label": "Asymptomatic outpatients with metastatic breast or lung cancer found to have choroidal metastasis on screening."
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "top": [
