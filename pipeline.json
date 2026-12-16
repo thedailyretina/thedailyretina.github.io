@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "note": "Only add dates from company releases, SEC filings, FDA or EMA (trade press only when it reports the primary source). 'confirmed' is the date of the source that last stated the timing. 'date' is set only for an exact day; 'when' is what the source says. Trials: industry-sponsored phase 3 and pivotal phase 2/3 retina trials that are recruiting or active, plus large network trials (DRCR/Jaeb and major multicenter academic studies). 'kind': 'trial' entries are dated by the estimated primary completion on ClinicalTrials.gov; replace with company readout guidance ('kind': 'readout') when a company states one. Before adding or keeping a trial, confirm it has not already reported results (company releases, SEC filings, trade press, registry results); if it has, drop it or move it to resolved. Every trial or readout title includes the trial acronym when one exists (registry acronym field, or the sponsor's name for the trial).",
   "items": [
     {
@@ -132,25 +132,6 @@
       "confirmed": "2026-11-09"
     },
     {
-      "id": "ksi101-peak",
-      "status": "upcoming",
-      "kind": "readout",
-      "group": "Q4 2026",
-      "sort": "2026-12-01",
-      "date": null,
-      "when": "Dec 2026",
-      "area": "Uveitis · MESI",
-      "disease": "Uveitis",
-      "title": "Tabirafusp alfa (KSI-101) PEAK Pivotal Analysis 1 topline (Kodiak)",
-      "detail": "Intravitreal tabirafusp alfa vs sham in macular edema secondary to inflammation; Pivotal Analysis 1 covers the first 300 PEAK patients (PEAK total n=600).",
-      "src": "Kodiak Q3 2026 release (8-K Ex. 99.1)",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001468748/000119312526458248/kod-ex99_1.htm",
-      "nct": [
-        "NCT06990399"
-      ],
-      "confirmed": "2026-11-12"
-    },
-    {
       "id": "ksi101-pinnacle",
       "status": "upcoming",
       "kind": "readout",
@@ -161,14 +142,14 @@
       "area": "Uveitis · MESI",
       "disease": "Uveitis",
       "title": "Tabirafusp alfa (KSI-101) PEAK/PINNACLE Pivotal Analysis 2 topline (Kodiak)",
-      "detail": "Pivotal Analysis 2 evaluates a second cohort of 600 subjects across PEAK and PINNACLE (n=300), vs sham in macular edema secondary to inflammation.",
-      "src": "Kodiak Q3 2026 release (8-K Ex. 99.1)",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001468748/000119312526458248/kod-ex99_1.htm",
+      "detail": "Enrollment is complete in the second pivotal cohort of 600 patients across PEAK and PINNACLE, vs sham in macular edema secondary to inflammation; topline data are anticipated in the second quarter of 2027.",
+      "src": "Kodiak release (Dec 15, 2026)",
+      "url": "https://www.prnewswire.com/news-releases/keyzelody-ksi-101-meets-primary-and-key-secondary-endpoints-in-phase-3-peak-study-in-patients-with-macular-edema-secondary-to-inflammation-mesi-demonstrating-a-potential-new-intravitreal-biologic-therapy-with-a-fast-and-powe-302967743.html",
       "nct": [
         "NCT06996080",
         "NCT06990399"
       ],
-      "confirmed": "2026-11-12"
+      "confirmed": "2026-12-15"
     },
     {
       "id": "ixovec-artemis",
@@ -1105,6 +1086,21 @@
         "NCT05844982"
       ],
       "confirmed": "2026-11-09"
+    },
+    {
+      "id": "ksi101-peak",
+      "status": "resolved",
+      "kind": "readout",
+      "disease": "Uveitis",
+      "date": "2026-12-15",
+      "outcome": "Met primary endpoint",
+      "title": "Tabirafusp alfa (KSI-101) PEAK Pivotal Analysis 1 topline (Kodiak)",
+      "detail": "Both doses of KSI-101 (Keyzelody) met the primary and key secondary endpoints vs sham in the first 300-patient pivotal cohort of PEAK (Pivotal Analysis 1) in macular edema secondary to inflammation.",
+      "src": "Kodiak release (Dec 15, 2026)",
+      "url": "https://www.prnewswire.com/news-releases/keyzelody-ksi-101-meets-primary-and-key-secondary-endpoints-in-phase-3-peak-study-in-patients-with-macular-edema-secondary-to-inflammation-mesi-demonstrating-a-potential-new-intravitreal-biologic-therapy-with-a-fast-and-powe-302967743.html",
+      "nct": [
+        "NCT06990399"
+      ]
     },
     {
       "id": "pst611-ct2a-start",
