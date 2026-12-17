@@ -1,6 +1,104 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "issues": [
+    {
+      "date": "2026-12-17",
+      "top": [
+        {
+          "h": "Annexon's phase 3 ARCHER II trial of the C1q inhibitor vonaprument in geographic atrophy will continue to its Month 24 primary endpoint after not reaching a Month 15 threshold",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001528115/000119312526497468/d151981dex991.htm",
+          "src": "Annexon (SEC filing)"
+        },
+        {
+          "h": "Partial ellipsoid zone attenuation and drusen volume were independently associated with progression to atrophy in intermediate AMD",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43198862/",
+          "src": "Ophthalmology"
+        },
+        {
+          "h": "EyePoint will cut about 59% of its employees to focus on its phase 3 DME program for Duravyu",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001314102/000119312526498454/eypt-20261216.htm",
+          "src": "EyePoint (SEC filing)"
+        }
+      ],
+      "items": [
+        {
+          "section": "industry",
+          "h": "Annexon's phase 3 ARCHER II trial of the C1q inhibitor vonaprument in geographic atrophy will continue to its Month 24 primary endpoint after not reaching a Month 15 threshold",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001528115/000119312526497468/d151981dex991.htm",
+          "src": "Annexon (SEC filing)",
+          "ctx": "The independent data monitoring committee determined that the 659-patient trial did not reach the Month 15 threshold but cleared its prespecified efficacy futility analysis and safety review, and recommended that it continue fully masked. Topline Month 24 efficacy and safety data for the overall study and both substudies are expected in the third quarter of 2027.",
+          "tag": "GA",
+          "lead": true
+        },
+        {
+          "section": "research",
+          "h": "Partial ellipsoid zone attenuation and drusen volume were independently associated with progression to atrophy in intermediate AMD",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43198862/",
+          "src": "Ophthalmology",
+          "ctx": "In 602 eyes followed for a median of 3 years at two centers, 132 (22%) developed atrophy, with hazard ratios of 1.25 for partial EZ attenuation and 1.41 for drusen volume, and eyes with relatively EZ-dominant profiles showed faster atrophy enlargement after onset.",
+          "tag": "AMD"
+        },
+        {
+          "section": "industry",
+          "h": "EyePoint will cut about 59% of its employees to focus on its phase 3 DME program for Duravyu",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001314102/000119312526498454/eypt-20261216.htm",
+          "src": "EyePoint (SEC filing)",
+          "ctx": "The reduction brings cumulative cuts since October 2026 to about 80%; the company estimates about $4.9 million in employee separation charges from this reduction, and topline data from the pivotal DME trials are expected early in the fourth quarter of 2027.",
+          "tag": "DME"
+        },
+        {
+          "section": "research",
+          "h": "Adjunctive slow-release dexamethasone was associated with less early macular edema after vitrectomy with silicone oil for PVR-related detachment in an exploratory post hoc analysis of a randomized trial",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43198966/",
+          "src": "British Journal of Ophthalmology",
+          "ctx": "Among 139 adults with grade C PVR, cumulative macular edema incidence reached 74.1% at 12 months; dexamethasone reduced its hazard at 90 days (HR, 0.37; 95% CI, 0.17-0.81) but not at 180 days (HR, 0.68; 95% CI, 0.41-1.12), and epiretinal membrane was consistently associated with edema.",
+          "tag": "Surgery"
+        },
+        {
+          "section": "research",
+          "h": "Perioperative opioid prescribing for vitreoretinal surgery was associated with a higher risk of late opioid prescribing in opioid-naive patients",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43193695/",
+          "src": "Graefe's Archive",
+          "ctx": "In a TriNetX cohort of 354,794 patients, late prescribing 90 to 450 days after surgery occurred in 9.3% of those given perioperative opioids vs 5.7% of those not given them (adjusted HR, 1.77; 95% CI, 1.73-1.82), and complex retinal detachment repair had the highest procedural hazard.",
+          "tag": "Surgery"
+        },
+        {
+          "section": "guidelines",
+          "h": "An international expert panel issued consensus recommendations on multimodal imaging biomarkers for personalizing nAMD treatment",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43193565/",
+          "src": "Eye",
+          "ctx": "The panel concluded that macular neovascularization type influences retreatment needs and the risk of atrophy and fibrosis, but that fluid location in the retina is the main biomarker for predicting outcomes and should guide personalized treatment decisions.",
+          "tag": "nAMD"
+        },
+        {
+          "section": "research",
+          "h": "A postmarketing analysis of suprachoroidal triamcinolone acetonide for uveitic macular edema found no reported endophthalmitis, choroidal hemorrhage or vitreous hemorrhage",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43195847/",
+          "src": "Clinical Ophthalmology",
+          "ctx": "Across 12,479 single-use vials distributed in the US from October 2021 to October 2024, periodic adverse drug experience reports submitted to the FDA included 90 adverse events (7 per 1000 vials), 4 of them related to increased IOP.",
+          "tag": "Uveitis"
+        }
+      ],
+      "lead": {
+        "section": "industry",
+        "h": "Annexon's phase 3 ARCHER II trial of the C1q inhibitor vonaprument in geographic atrophy will continue to its Month 24 primary endpoint after not reaching a Month 15 threshold",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001528115/000119312526497468/d151981dex991.htm",
+        "src": "Annexon (SEC filing)",
+        "ctx": "The independent data monitoring committee determined that the 659-patient trial did not reach the Month 15 threshold but cleared its prespecified efficacy futility analysis and safety review, and recommended that it continue fully masked. Topline Month 24 efficacy and safety data for the overall study and both substudies are expected in the third quarter of 2027.",
+        "tag": "GA",
+        "why": "A complement inhibitor designed to protect against vision loss remains in late-stage testing for GA, but no ARCHER II efficacy data have been disclosed and its prospects now rest on the Month 24 readout."
+      },
+      "numbers": [
+        {
+          "big": "659",
+          "label": "Patients enrolled in the phase 3 ARCHER II trial of vonaprument in geographic atrophy."
+        },
+        {
+          "big": "74.1%",
+          "label": "Cumulative incidence of macular edema at 12 months after vitrectomy with silicone oil for PVR-related detachment."
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "top": [
