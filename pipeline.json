@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "note": "Only add dates from company releases, SEC filings, FDA or EMA (trade press only when it reports the primary source). 'confirmed' is the date of the source that last stated the timing. 'date' is set only for an exact day; 'when' is what the source says. Trials: industry-sponsored phase 3 and pivotal phase 2/3 retina trials that are recruiting or active, plus large network trials (DRCR/Jaeb and major multicenter academic studies). 'kind': 'trial' entries are dated by the estimated primary completion on ClinicalTrials.gov; replace with company readout guidance ('kind': 'readout') when a company states one. Before adding or keeping a trial, confirm it has not already reported results (company releases, SEC filings, trade press, registry results); if it has, drop it or move it to resolved. Every trial or readout title includes the trial acronym when one exists (registry acronym field, or the sponsor's name for the trial).",
   "items": [
     {
@@ -116,20 +116,20 @@
       "id": "vonaprument-archer2",
       "status": "upcoming",
       "kind": "readout",
-      "group": "Q4 2026",
-      "sort": "2026-10-01",
+      "group": "Q3 2027",
+      "sort": "2027-07-01",
       "date": null,
-      "when": "Q4 2026",
+      "when": "Q3 2027",
       "area": "GA · Complement",
       "disease": "GA",
-      "title": "Vonaprument (ANX007) ARCHER II phase 3 Month 15 primary endpoint DMC assessment (Annexon)",
-      "detail": "An independent Data Monitoring Committee will assess the Month 15 primary endpoint in Q4 2026; if it recommends the endpoint has been met, sub-study results are anticipated in Q1 2027, otherwise the trial may continue to the Month 24 analysis, with completion expected in Q3 2027. Vonaprument vs sham in GA (n=659).",
-      "src": "Annexon Q3 2026 release (8-K Ex. 99.1, Nov 9, 2026)",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001528115/000119312526453557/annx-ex99_1.htm",
+      "title": "Vonaprument (ANX007) ARCHER II phase 3 Month 24 topline (Annexon)",
+      "detail": "The independent Data Monitoring Committee determined that ARCHER II did not reach the Month 15 threshold but cleared its prespecified efficacy futility analysis and passed its safety review; the trial continues fully masked to Month 24, with topline data for the overall study and both substudies expected in the third quarter of 2027 (previously a Q4 2026 Month 15 DMC assessment). Vonaprument vs sham in GA (n=659).",
+      "src": "Annexon release (8-K Ex. 99.1, Dec 15, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001528115/000119312526497468/d151981dex991.htm",
       "nct": [
         "NCT06510816"
       ],
-      "confirmed": "2026-11-09"
+      "confirmed": "2026-12-15"
     },
     {
       "id": "ksi101-pinnacle",
