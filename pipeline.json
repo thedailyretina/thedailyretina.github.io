@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "note": "Only add dates from company releases, SEC filings, FDA or EMA (trade press only when it reports the primary source). 'confirmed' is the date of the source that last stated the timing. 'date' is set only for an exact day; 'when' is what the source says. Trials: industry-sponsored phase 3 and pivotal phase 2/3 retina trials that are recruiting or active, plus large network trials (DRCR/Jaeb and major multicenter academic studies). 'kind': 'trial' entries are dated by the estimated primary completion on ClinicalTrials.gov; replace with company readout guidance ('kind': 'readout') when a company states one. Before adding or keeping a trial, confirm it has not already reported results (company releases, SEC filings, trade press, registry results); if it has, drop it or move it to resolved. Every trial or readout title includes the trial acronym when one exists (registry acronym field, or the sponsor's name for the trial).",
   "items": [
     {
@@ -1086,6 +1086,18 @@
         "NCT05844982"
       ],
       "confirmed": "2026-11-09"
+    },
+    {
+      "id": "opgx-lca5-ph3-start",
+      "status": "resolved",
+      "kind": "start",
+      "disease": "IRD",
+      "date": "2026-12-17",
+      "outcome": "First participant dosed",
+      "title": "OPGx-LCA5 registrational phase 3 in LCA5-associated IRD (Opus Genetics)",
+      "detail": "Opus Genetics dosed the first participant in its registrational phase 3 trial of OPGx-LCA5, a subretinal AAV8 gene therapy, which is designed to evaluate eight participants with LCA5-associated IRD and incorporates a six-month natural history run-in; topline six-month efficacy data are expected by the end of 2027.",
+      "src": "Opus Genetics release (Dec 17, 2026)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423388/0/en/opus-genetics-announces-first-participant-dosed-in-registrational-phase-3-trial-of-opgx-lca5-for-lca5-associated-inherited-retinal-disease.html"
     },
     {
       "id": "ksi101-peak",
