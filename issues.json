@@ -1,6 +1,116 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "issues": [
+    {
+      "date": "2026-12-18",
+      "top": [
+        {
+          "h": "Three-year follow-up of the phase 1/2 trial of ATSN-101, a subretinal gene therapy for GUCY2D-associated Leber congenital amaurosis type 1, found no serious treatment-emergent adverse events from year 1 to year 3 and sustained light-sensitivity gains at the high dose",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43203454/",
+          "src": "JAMA Ophthalmology"
+        },
+        {
+          "h": "Opus Genetics dosed the first participant in its registrational phase 3 trial of the subretinal gene therapy OPGx-LCA5 for LCA5-associated inherited retinal disease",
+          "url": "https://www.globenewswire.com/news-release/2026/12/17/3423388/0/en/opus-genetics-announces-first-participant-dosed-in-registrational-phase-3-trial-of-opgx-lca5-for-lca5-associated-inherited-retinal-disease.html",
+          "src": "Opus Genetics"
+        },
+        {
+          "h": "Cencora completed its transaction with EyeSouth Partners for approximately $900 million",
+          "url": "https://investor.cencora.com/news/news-details/2026/Cencora-Completes-EyeSouth-Partners-Transaction/default.aspx",
+          "src": "Cencora"
+        }
+      ],
+      "items": [
+        {
+          "section": "research",
+          "h": "Three-year follow-up of the phase 1/2 trial of ATSN-101, a subretinal gene therapy for GUCY2D-associated Leber congenital amaurosis type 1, found no serious treatment-emergent adverse events from year 1 to year 3 and sustained light-sensitivity gains at the high dose",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43203454/",
+          "src": "JAMA Ophthalmology",
+          "ctx": "In this post hoc analysis of the 15-participant open-label trial, the difference in dark-adapted full-field stimulus testing between treated and untreated eyes of high-dose recipients was 19.2 dB at year 1 and 17.2 dB at year 3, and 5 of 6 high-dose participants who completed mobility testing achieved the maximum score in the treated eye. Cumulative BCVA change did not appear to differ between treated and untreated eyes (P = .11)",
+          "tag": "IRD",
+          "lead": true
+        },
+        {
+          "section": "industry",
+          "h": "Opus Genetics dosed the first participant in its registrational phase 3 trial of the subretinal gene therapy OPGx-LCA5 for LCA5-associated inherited retinal disease",
+          "url": "https://www.globenewswire.com/news-release/2026/12/17/3423388/0/en/opus-genetics-announces-first-participant-dosed-in-registrational-phase-3-trial-of-opgx-lca5-for-lca5-associated-inherited-retinal-disease.html",
+          "src": "Opus Genetics",
+          "ctx": "The trial plans to treat eight participants after a six-month natural history run-in, with a primary endpoint of a mean improvement of at least 7 dB in retinal sensitivity across the central 16 test loci at six months, and the company expects topline six-month efficacy data by the end of 2027.",
+          "tag": "IRD"
+        },
+        {
+          "section": "industry",
+          "h": "Cencora completed its transaction with EyeSouth Partners for approximately $900 million",
+          "url": "https://investor.cencora.com/news/news-details/2026/Cencora-Completes-EyeSouth-Partners-Transaction/default.aspx",
+          "src": "Cencora",
+          "ctx": "The company said it has added 50 retina physicians formerly with EyeSouth Partners to Retina Consultants of America.",
+          "tag": "Practice"
+        },
+        {
+          "section": "research",
+          "h": "Late-phase ICGA hypofluorescent lesions in central serous chorioretinopathy were associated with recurrence and macular neovascularization in a retrospective multicenter cohort (MICRoN Report 31)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43205860/",
+          "src": "American Journal of Ophthalmology",
+          "ctx": "Among 142 eyes followed for a median of 15 months, recurrence occurred in 56.8% of eyes with these lesions vs 24.1% without and MNV in 30.7% vs 1.9%, and double-layer sign–associated lesions were associated with MNV in the multivariable model (OR, 7.99; 95% CI, 2.34-34.9)",
+          "tag": "CSCR"
+        },
+        {
+          "section": "research",
+          "h": "Suprachoroidal AL-001, an AAV vector encoding an anti-VEGF fusion protein, had no dose-limiting toxicities within 28 days after dosing in a 7-patient phase 1 dose-escalation trial in nAMD",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43201276/",
+          "src": "Frontiers in Pharmacology",
+          "ctx": "AL-001-related events were ocular and mild or moderate, including two delayed inflammatory events at the highest dose, and five patients received nine rescue injections through week 52.",
+          "tag": "Gene therapy"
+        },
+        {
+          "section": "research",
+          "h": "The Lancet published a letter titled \"Results of the COAST and ShORe trials of sozinibercept (OPT-302).\"",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43205403/",
+          "src": "The Lancet",
+          "ctx": "The abstract is not yet publicly available; the findings will be covered in a future issue once it is.",
+          "tag": "nAMD"
+        },
+        {
+          "section": "industry",
+          "h": "Kodiak Sciences priced an upsized public offering of 3,478,261 shares at $126.00 per share, for gross proceeds of approximately $438.3 million",
+          "url": "https://ir.kodiak.com/news-releases/news-release-details/kodiak-sciences-announces-pricing-upsized-public-offering-0",
+          "src": "Kodiak Sciences",
+          "ctx": "Underwriters have a 30-day option to purchase up to an additional 521,739 shares, and the offering is expected to close on or about December 18, 2026.",
+          "tag": "Financing"
+        },
+        {
+          "section": "research",
+          "h": "The crude annual incidence of surgically treated primary rhegmatogenous retinal detachment in Finland rose from 13.28 to 23.22 per 100,000 between 2000 and 2022 in a nationwide registry study",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43196814/",
+          "src": "Acta Ophthalmologica",
+          "ctx": "Among 22,537 individuals, the age- and sex-adjusted incidence rose from 13.28 to 19.67 per 100,000, and males had a higher risk than females (IRR, 1.72; 95% CI, 1.68-1.77)",
+          "tag": "Surgery"
+        }
+      ],
+      "lead": {
+        "section": "research",
+        "h": "Three-year follow-up of the phase 1/2 trial of ATSN-101, a subretinal gene therapy for GUCY2D-associated Leber congenital amaurosis type 1, found no serious treatment-emergent adverse events from year 1 to year 3 and sustained light-sensitivity gains at the high dose",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43203454/",
+        "src": "JAMA Ophthalmology",
+        "ctx": "In this post hoc analysis of the 15-participant open-label trial, the difference in dark-adapted full-field stimulus testing between treated and untreated eyes of high-dose recipients was 19.2 dB at year 1 and 17.2 dB at year 3, and 5 of 6 high-dose participants who completed mobility testing achieved the maximum score in the treated eye. Cumulative BCVA change did not appear to differ between treated and untreated eyes (P = .11)",
+        "tag": "IRD",
+        "why": "For LCA1, an infantile-onset inherited retinal disease with no approved treatments, these small open-label data suggest that light-sensitivity gains after a single subretinal dose persisted through 3 years, although cumulative BCVA change did not appear to differ between treated and untreated eyes."
+      },
+      "numbers": [
+        {
+          "big": "17.2 dB",
+          "label": "Difference in dark-adapted full-field stimulus testing between treated and untreated eyes of high-dose ATSN-101 recipients at year 3."
+        },
+        {
+          "big": "22,537",
+          "label": "Individuals surgically treated for primary rhegmatogenous retinal detachment in Finland from 2000 to 2022."
+        },
+        {
+          "big": "50",
+          "label": "Retina physicians formerly with EyeSouth Partners added to Retina Consultants of America."
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "top": [
