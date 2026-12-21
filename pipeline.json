@@ -1,23 +1,7 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "note": "Only add dates from company releases, SEC filings, FDA or EMA (trade press only when it reports the primary source). 'confirmed' is the date of the source that last stated the timing. 'date' is set only for an exact day; 'when' is what the source says. Trials: industry-sponsored phase 3 and pivotal phase 2/3 retina trials that are recruiting or active, plus large network trials (DRCR/Jaeb and major multicenter academic studies). 'kind': 'trial' entries are dated by the estimated primary completion on ClinicalTrials.gov; replace with company readout guidance ('kind': 'readout') when a company states one. Before adding or keeping a trial, confirm it has not already reported results (company releases, SEC filings, trade press, registry results); if it has, drop it or move it to resolved. Every trial or readout title includes the trial acronym when one exists (registry acronym field, or the sponsor's name for the trial).",
   "items": [
-    {
-      "id": "fovlussea-ec",
-      "status": "upcoming",
-      "kind": "eu",
-      "group": "Coming up",
-      "sort": "2026-10-16",
-      "date": null,
-      "when": "Pending",
-      "area": "nAMD · DME · RVO",
-      "title": "Fovlussea, a ranibizumab biosimilar (Accord Healthcare)",
-      "detail": "CHMP adopted a positive opinion at its Oct 12–15 meeting. The European Commission decision is pending.",
-      "src": "EMA",
-      "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-12-15-october-2026",
-      "confirmed": "2026-10-16",
-      "disease": "nAMD"
-    },
     {
       "id": "tinlarebant-pdufa",
       "status": "upcoming",
@@ -82,10 +66,10 @@
       "when": "Early Q4 2027",
       "area": "DME",
       "title": "Duravyu COMO and CAPRI phase 3 topline (EyePoint)",
-      "detail": "Vorolanib insert in DME; the two trials are fully enrolled with over 550 patients. EyePoint is prioritizing DME and will conclude its wet AMD program before completion of the full second year of the Phase 3 studies.",
-      "src": "EyePoint Q3 2026 report (8-K Ex. 99.1)",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001314102/000119312526456889/eypt-ex99_1.htm",
-      "confirmed": "2026-11-12",
+      "detail": "Vorolanib insert vs aflibercept 2 mg in DME; both trials are fully enrolled, with 551 patients across the two trials, and EyePoint announced on Dec 14, 2026 that the independent DSMC recommended both continue as planned with no protocol modifications.",
+      "src": "EyePoint release (8-K Ex. 99.1, Dec 14, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001314102/000119312526495226/eypt-ex99_1.htm",
+      "confirmed": "2026-12-14",
       "disease": "DME/DR",
       "nct": [
         "NCT07449923",
@@ -641,13 +625,13 @@
       "area": "GA · Gene therapy",
       "disease": "GA",
       "title": "OCU410 ArMaDa3 phase 3 in GA (Ocugen)",
-      "detail": "Registrational trial of OCU410 in GA (n=237); recruiting. Trial name per Ocugen Q2 2026 release.",
+      "detail": "Registrational trial of OCU410 in GA (n=240); recruiting. Trial name per Ocugen Q3 2026 release.",
       "src": "ClinicalTrials.gov NCT07770828",
       "url": "https://clinicaltrials.gov/study/NCT07770828",
       "nct": [
         "NCT07770828"
       ],
-      "confirmed": "2026-10-26"
+      "confirmed": "2026-12-21"
     },
     {
       "id": "ocu400-rp",
@@ -1115,6 +1099,18 @@
       ]
     },
     {
+      "id": "fovlussea-ec",
+      "status": "resolved",
+      "kind": "eu",
+      "disease": "nAMD",
+      "date": "2026-12-09",
+      "outcome": "Approved",
+      "title": "Fovlussea, a ranibizumab biosimilar (Accord Healthcare)",
+      "detail": "The European Commission granted a marketing authorisation valid throughout the EU on Dec 9, 2026.",
+      "src": "EMA (EPAR medicine overview)",
+      "url": "https://www.ema.europa.eu/en/documents/overview/fovlussea-epar-medicine-overview_en.pdf"
+    },
+    {
       "id": "pst611-ct2a-start",
       "status": "resolved",
       "kind": "start",
@@ -1227,18 +1223,6 @@
       "detail": "Both doses (0.5 mg and 0.8 mg) met Week 52 BCVA non-inferiority vs ranibizumab 0.5 mg (n=984); effect sizes not disclosed. Higher rates of PDR, vitreous hemorrhage and discontinuations due to adverse events vs ranibizumab.",
       "src": "Merck",
       "url": "https://www.merck.com/news/mercks-remigromig-a-tri-specific-agonist-of-the-wingless-related-integration-site-wnt-pathway-met-primary-endpoint-in-the-pivotal-phase-2b-3-brunello-study-of-adults-with-diabetic-macular/"
-    },
-    {
-      "id": "laruzova-vista",
-      "status": "resolved",
-      "kind": "readout",
-      "disease": "IRD",
-      "date": "2026-09-21",
-      "outcome": "Met primary endpoint",
-      "title": "Laru-zova VISTA, X-linked RP (Beacon)",
-      "detail": "The pivotal VISTA trial met its primary endpoint; a rolling BLA is planned.",
-      "src": "Ophthalmology Times",
-      "url": "https://www.ophthalmologytimes.com/view/laru-zova-meets-primary-endpoint-in-pivotal-vista-trial-for-x-linked-retinitis-pigmentosa"
     }
   ]
 }
