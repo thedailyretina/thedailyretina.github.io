@@ -1,6 +1,100 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "issues": [
+    {
+      "date": "2026-12-21",
+      "top": [
+        {
+          "h": "Oral danicopan did not slow geographic atrophy growth over 52 weeks in the phase 2 OnwarD trial",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214888/",
+          "src": "Ophthalmology Science"
+        },
+        {
+          "h": "Metformin exposure was associated with lower adjusted odds of proliferative vitreoretinopathy after primary rhegmatogenous retinal detachment repair in a US retina-practice database",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43210230/",
+          "src": "IOVS"
+        },
+        {
+          "h": "A preoperative model for 12-month redetachment after vitrectomy with silicone oil tamponade for rhegmatogenous retinal detachment held up in external validation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43212086/",
+          "src": "British Journal of Ophthalmology"
+        }
+      ],
+      "items": [
+        {
+          "section": "research",
+          "h": "Oral danicopan did not slow geographic atrophy growth over 52 weeks in the phase 2 OnwarD trial",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214888/",
+          "src": "Ophthalmology Science",
+          "ctx": "In this double-masked, placebo-controlled dose-finding trial of 365 patients, danicopan 200 mg twice daily had the greatest numerical relative reduction in square-root GA lesion area vs placebo at week 52 (3.7%), but the difference was not statistically significant (P = 0.9222). Key secondary and exploratory end points did not differ significantly from placebo, and treatment-emergent adverse event frequency was similar among groups.",
+          "tag": "GA",
+          "lead": true
+        },
+        {
+          "section": "research",
+          "h": "Metformin exposure was associated with lower adjusted odds of proliferative vitreoretinopathy after primary rhegmatogenous retinal detachment repair in a US retina-practice database",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43210230/",
+          "src": "IOVS",
+          "ctx": "Among 57,264 eyes in the Vestrum Health database, PVR within 180 days occurred in 11.5% of patients exposed and 11.2% not exposed to metformin (P = 0.45), but multivariable regression found an adjusted OR of 0.82 (95% CI, 0.72-0.93)",
+          "tag": "Surgery"
+        },
+        {
+          "section": "research",
+          "h": "A preoperative model for 12-month redetachment after vitrectomy with silicone oil tamponade for rhegmatogenous retinal detachment held up in external validation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43212086/",
+          "src": "British Journal of Ophthalmology",
+          "ctx": "The logistic regression model, using detachment extent, PVR grade, axial length, inferior retinal breaks and lens status, had an AUC of 0.891 (95% CI, 0.840-0.935) in a 308-patient external cohort, identical to the published Wickham regression equation (0.891), and the authors state that prospective multicentre validation is required before clinical use.",
+          "tag": "Surgery"
+        },
+        {
+          "section": "research",
+          "h": "In the IRIS Registry, visual acuity in retinitis pigmentosa declined by 0.033 logMAR per year, with the fastest decline in eyes with the thinnest central subfield",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43210220/",
+          "src": "TVST",
+          "ctx": "Eyes with central subfield thickness below 195 µm had the poorest baseline VA (0.786 logMAR) and the fastest decline (0.067 logMAR/year), and the estimated time to a 0.06 logMAR loss rose from 0.9 years in these eyes to 2.5 years in eyes thicker than 255 µm.",
+          "tag": "IRD"
+        },
+        {
+          "section": "research",
+          "h": "Geographic atrophy grew at rates comparable to global studies in a retrospective multicenter East Asian natural history cohort",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43211840/",
+          "src": "Ophthalmology Retina",
+          "ctx": "Across 187 eyes of 156 patients from 16 sites in Korea, Taiwan and China, the square-root lesion growth rate was 0.313 mm/year (95% CI, 0.268-0.358), and faster growth was associated with multifocal and non-subfoveal GA and median choroidal thickness below 133 μm.",
+          "tag": "GA"
+        },
+        {
+          "section": "research",
+          "h": "Patients with glaucoma had more intraretinal fluid and schisis after membrane peel surgery, and worse final visual acuity after ERM peel, in a retrospective cohort",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214558/",
+          "src": "Ophthalmology Science",
+          "ctx": "Among 156 eyes of 153 patients (38% with glaucoma), intraretinal fluid at postoperative month 6 occurred in 65% vs 29% of patients with ERM with vs without glaucoma and schisis in 52% vs 16%, and final VA in patients with ERM was 0.82 vs 0.45 logMAR.",
+          "tag": "Surgery"
+        }
+      ],
+      "lead": {
+        "section": "research",
+        "h": "Oral danicopan did not slow geographic atrophy growth over 52 weeks in the phase 2 OnwarD trial",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43214888/",
+        "src": "Ophthalmology Science",
+        "ctx": "In this double-masked, placebo-controlled dose-finding trial of 365 patients, danicopan 200 mg twice daily had the greatest numerical relative reduction in square-root GA lesion area vs placebo at week 52 (3.7%), but the difference was not statistically significant (P = 0.9222). Key secondary and exploratory end points did not differ significantly from placebo, and treatment-emergent adverse event frequency was similar among groups.",
+        "tag": "GA",
+        "why": "For retina specialists following complement-targeted GA therapy, oral factor D inhibition with danicopan did not improve anatomical or functional GA outcomes over 52 weeks in this trial, and no clear trend was seen between lesion growth and systemic drug concentration or alternative pathway inhibition."
+      },
+      "numbers": [
+        {
+          "big": "365",
+          "label": "Patients randomized in the phase 2 OnwarD trial of oral danicopan for geographic atrophy."
+        },
+        {
+          "big": "57,264",
+          "label": "Eyes with primary rhegmatogenous retinal detachment repair analyzed in the metformin and PVR database study."
+        },
+        {
+          "big": "0.033 logMAR",
+          "label": "Annual rate of visual acuity decline in the IRIS Registry retinitis pigmentosa population."
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "top": [
