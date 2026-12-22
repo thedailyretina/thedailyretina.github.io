@@ -1,6 +1,88 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "issues": [
+    {
+      "date": "2026-12-22",
+      "top": [
+        {
+          "h": "Moorfields Private became the first UK provider to offer the PRIMA retinal implant for advanced geographic atrophy outside a clinical trial",
+          "url": "https://www.waeh.org/news/moorfields-private-first-in-uk-to-offer-pioneering-prima-retinal-implant-for-advanced-dry-amd/",
+          "src": "Moorfields Eye Hospital via WAEH"
+        },
+        {
+          "h": "Outlook Therapeutics, maker of the ophthalmic bevacizumab Lytenava, reported substantial doubt about its ability to continue as a going concern",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001649989/000110465926139146/otlk-20260930x10k.htm",
+          "src": "SEC Form 10-K"
+        },
+        {
+          "h": "AMD was associated with higher odds of falls in a meta-analysis of observational studies, with the certainty of evidence rated low",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43225100/",
+          "src": "Ophthalmology Science"
+        }
+      ],
+      "items": [
+        {
+          "section": "industry",
+          "h": "Moorfields Private became the first UK provider to offer the PRIMA retinal implant for advanced geographic atrophy outside a clinical trial",
+          "url": "https://www.waeh.org/news/moorfields-private-first-in-uk-to-offer-pioneering-prima-retinal-implant-for-advanced-dry-amd/",
+          "src": "Moorfields Eye Hospital via WAEH",
+          "ctx": "The offering follows CE mark approval of PRIMA for advanced geographic atrophy caused by dry AMD. Moorfields was the only UK site in the European PRIMA trial, in which 84% of participants who had lost their central vision could read letters, numbers and words.",
+          "tag": "GA",
+          "lead": true
+        },
+        {
+          "section": "industry",
+          "h": "Outlook Therapeutics, maker of the ophthalmic bevacizumab Lytenava, reported substantial doubt about its ability to continue as a going concern",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001649989/000110465926139146/otlk-20260930x10k.htm",
+          "src": "SEC Form 10-K",
+          "ctx": "The company's annual report for the fiscal year ended September 30, 2026, states that it commercially launched Lytenava in the US in November 2026.",
+          "tag": "nAMD"
+        },
+        {
+          "section": "research",
+          "h": "AMD was associated with higher odds of falls in a meta-analysis of observational studies, with the certainty of evidence rated low",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43225100/",
+          "src": "Ophthalmology Science",
+          "ctx": "Five studies contributing adjusted or matched estimates gave a pooled OR of 1.67 (95% CI, 1.19-2.35; I² = 99.6%), and 2 studies reporting adjusted HRs gave an HR for incident falls of 1.29 (95% CI, 1.09-1.52)",
+          "tag": "AMD"
+        },
+        {
+          "section": "research",
+          "h": "Ocular neovascularization developed in 11.9% of eyes after non-arteritic retinal artery occlusion in a UK retrospective series, with diabetes as a predictor",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43224225/",
+          "src": "BMC Ophthalmology",
+          "ctx": "Among 67 eyes, neovascularization followed 14.6% of CRAOs and 8.3% of BRAOs, and mean time to neovascularization was 5.2 months after CRAO vs 21 months after BRAO.",
+          "tag": "RAO"
+        },
+        {
+          "section": "research",
+          "h": "Full-field stimulus test thresholds correlated with performance-based functional vision in ultra-low-vision retinitis pigmentosa",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43225097/",
+          "src": "Ophthalmology Science",
+          "ctx": "In 70 eyes of 35 patients, measurable thresholds were obtained in 9 of 14 eyes with no light perception, and thresholds correlated with tabletop (ρ = -0.70 to -0.46) and mobility (ρ = -0.65) performance but not with questionnaire scores.",
+          "tag": "IRD"
+        }
+      ],
+      "lead": {
+        "section": "industry",
+        "h": "Moorfields Private became the first UK provider to offer the PRIMA retinal implant for advanced geographic atrophy outside a clinical trial",
+        "url": "https://www.waeh.org/news/moorfields-private-first-in-uk-to-offer-pioneering-prima-retinal-implant-for-advanced-dry-amd/",
+        "src": "Moorfields Eye Hospital via WAEH",
+        "ctx": "The offering follows CE mark approval of PRIMA for advanced geographic atrophy caused by dry AMD. Moorfields was the only UK site in the European PRIMA trial, in which 84% of participants who had lost their central vision could read letters, numbers and words.",
+        "tag": "GA",
+        "why": "With CE marking, PRIMA is moving from clinical research into clinical practice in Europe, and Moorfields Private is now offering UK patients with advanced geographic atrophy from dry AMD the implant outside a trial."
+      },
+      "numbers": [
+        {
+          "big": "84%",
+          "label": "Participants in the European PRIMA trial who had lost central vision and could read letters, numbers and words."
+        },
+        {
+          "big": "11.9%",
+          "label": "Eyes that developed ocular neovascularization after non-arteritic retinal artery occlusion in the UK series."
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "top": [
