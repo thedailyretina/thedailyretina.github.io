@@ -1,6 +1,80 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "issues": [
+    {
+      "date": "2026-12-23",
+      "top": [
+        {
+          "h": "AMD genetic risk profile was not associated with visual or anatomic response to anti-VEGF therapy in neovascular AMD",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43212085/",
+          "src": "British Journal of Ophthalmology"
+        },
+        {
+          "h": "Spectralis measured central subfield thickness a mean 34.0 µm higher than Topcon Triton in patients with diabetic macular oedema, and conversion equations harmonised the two devices",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43212084/",
+          "src": "British Journal of Ophthalmology"
+        },
+        {
+          "h": "FDA approved a US clinical study of Samsara Vision's SING IMT telescope implant in late-stage AMD patients who have already had cataract surgery",
+          "url": "https://finance.yahoo.com/healthcare/articles/samsara-vision-secures-major-us-184700380.html",
+          "src": "Samsara Vision via Business Wire"
+        }
+      ],
+      "items": [
+        {
+          "section": "research",
+          "h": "AMD genetic risk profile was not associated with visual or anatomic response to anti-VEGF therapy in neovascular AMD",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43212085/",
+          "src": "British Journal of Ophthalmology",
+          "ctx": "In 695 eyes of 540 patients treated with ranibizumab or aflibercept at two UK NHS centres, changes in visual acuity and central retinal thickness at 3 and 24 months did not differ across low, intermediate and high genotype risk profiles based on chromosome 1, 10 and C3 variants. Borderline CRT differences for two SNPs were no longer significant after adjustment for baseline CRT.",
+          "tag": "nAMD",
+          "lead": true
+        },
+        {
+          "section": "research",
+          "h": "Spectralis measured central subfield thickness a mean 34.0 µm higher than Topcon Triton in patients with diabetic macular oedema, and conversion equations harmonised the two devices",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43212084/",
+          "src": "British Journal of Ophthalmology",
+          "ctx": "In the prospective ACE-OCT study of 645 eyes from 338 patients at one UK centre, 98.1% of predicted CST values fell within 10% of observed measurements, with 2.8% disagreement at a 250 µm clinical threshold.",
+          "tag": "DME"
+        },
+        {
+          "section": "industry",
+          "h": "FDA approved a US clinical study of Samsara Vision's SING IMT telescope implant in late-stage AMD patients who have already had cataract surgery",
+          "url": "https://finance.yahoo.com/healthcare/articles/samsara-vision-secures-major-us-184700380.html",
+          "src": "Samsara Vision via Business Wire",
+          "ctx": "The company gave no US enrollment or site numbers and describes its 12-site European PERSPECTIVE study in pseudophakic patients as nearing completion.",
+          "tag": "Devices"
+        },
+        {
+          "section": "research",
+          "h": "Higher aqueous ANGPTL4 was associated with persistent macular fluid despite anti-VEGF therapy in a small cross-sectional nAMD biomarker study of deliberately selected extreme responders",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43228563/",
+          "src": "British Journal of Ophthalmology",
+          "ctx": "Among 80 participants, median ANGPTL4 was 2491 pg/mL in cataract controls, 4864 in excellent responders and 7053 in suboptimal responders, while VEGF-A was comparably suppressed in both responder groups; the authors call ANGPTL4 a candidate biomarker, not a treatment-burden-independent predictor.",
+          "tag": "nAMD"
+        }
+      ],
+      "lead": {
+        "section": "research",
+        "h": "AMD genetic risk profile was not associated with visual or anatomic response to anti-VEGF therapy in neovascular AMD",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43212085/",
+        "src": "British Journal of Ophthalmology",
+        "ctx": "In 695 eyes of 540 patients treated with ranibizumab or aflibercept at two UK NHS centres, changes in visual acuity and central retinal thickness at 3 and 24 months did not differ across low, intermediate and high genotype risk profiles based on chromosome 1, 10 and C3 variants. Borderline CRT differences for two SNPs were no longer significant after adjustment for baseline CRT.",
+        "tag": "nAMD",
+        "why": "The findings do not support using established AMD risk genotypes to anticipate an individual patient's anti-VEGF response, though the study was observational and limited to ranibizumab and aflibercept."
+      },
+      "numbers": [
+        {
+          "big": "695",
+          "label": "Treated nAMD eyes in the UK study of genetic risk and anti-VEGF response."
+        },
+        {
+          "big": "34.0 µm",
+          "label": "Mean amount by which Spectralis exceeded Topcon Triton for central subfield thickness in the ACE-OCT study."
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "top": [
