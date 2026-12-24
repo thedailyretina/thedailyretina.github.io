@@ -1,6 +1,88 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "issues": [
+    {
+      "date": "2026-12-24",
+      "top": [
+        {
+          "h": "Congress passed a health package that raises 2027 Medicare physician fee schedule payments by 2.365% for most physicians",
+          "url": "https://www.medicaleconomics.com/view/physician-groups-welcome-medicare-pay-relief-prior-authorization-reform-in-senate-passed-bill",
+          "src": "Medical Economics"
+        },
+        {
+          "h": "Adjunctive methotrexate was associated with less postoperative PVR but not with better final reattachment in a meta-analysis of rhegmatogenous retinal detachment surgery",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43224585/",
+          "src": "Int J Retina Vitreous"
+        },
+        {
+          "h": "Children with Vogt-Koyanagi-Harada disease who presented in the initial-acute stage had better final visual acuity than late-chronic presenters in a 20-year cohort",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43231292/",
+          "src": "Ocul Immunol Inflamm"
+        }
+      ],
+      "items": [
+        {
+          "section": "fda",
+          "h": "Congress passed a health package that raises 2027 Medicare physician fee schedule payments by 2.365% for most physicians",
+          "url": "https://www.medicaleconomics.com/view/physician-groups-welcome-medicare-pay-relief-prior-authorization-reform-in-senate-passed-bill",
+          "src": "Medical Economics",
+          "ctx": "The Health Care Extenders and Improvement Act, which passed the House 358-6 and the Senate by voice vote, sets the increase at 1.864% for qualifying alternative payment model participants through December 31, 2027, and was sent to the president for signature. It also raises the budget neutrality trigger from $20 million to $57.64 million starting in 2028 and extends the 2% Medicare sequestration cut as an offset.",
+          "tag": "Payment",
+          "lead": true
+        },
+        {
+          "section": "research",
+          "h": "Adjunctive methotrexate was associated with less postoperative PVR but not with better final reattachment in a meta-analysis of rhegmatogenous retinal detachment surgery",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43224585/",
+          "src": "Int J Retina Vitreous",
+          "ctx": "Across 6 comparative studies (131 methotrexate vs 138 control patients), the RR for postoperative PVR was 0.56 (95% CI, 0.40-0.77); final reattachment did not differ across 8 studies (215 vs 207 patients; RR, 1.07; 95% CI, 0.90-1.28), and the authors rated the certainty of evidence as very low and the findings as hypothesis-generating.",
+          "tag": "Surgery"
+        },
+        {
+          "section": "research",
+          "h": "Children with Vogt-Koyanagi-Harada disease who presented in the initial-acute stage had better final visual acuity than late-chronic presenters in a 20-year cohort",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43231292/",
+          "src": "Ocul Immunol Inflamm",
+          "ctx": "Among 60 children (120 eyes) at a tertiary center in South India, final median BCVA was 0.00 vs 0.47 logMAR in initial-acute vs late-chronic presenters, and recurrence occurred in 24 children (40%)",
+          "tag": "Uveitis"
+        },
+        {
+          "section": "research",
+          "h": "A clinicopathologic study of one enucleated eye with pegcetacoplan-associated retinal vasculopathy found Fas/FasL-rich choroidal inflammation and Fas upregulation in the retina and optic nerve head",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43224566/",
+          "src": "Int J Retina Vitreous",
+          "ctx": "Unlike eyes with exogenous endophthalmitis, the eye with drug-induced immune-mediated retinal vasculopathy and choroiditis had no retinal inflammatory infiltrate, and the authors propose that immune infiltration at the optic disc may activate the Fas/FasL pathway, contributing to vascular endothelial apoptosis and occlusion.",
+          "tag": "GA"
+        },
+        {
+          "section": "industry",
+          "h": "OpZira submitted a European CE marking application for the AdaptDx Pro dark adaptometer",
+          "url": "https://www.businesswire.com/news/home/20261222978779/en/",
+          "src": "Business Wire",
+          "ctx": "The proposed indication is a diagnostic aid for detecting and monitoring AMD and other conditions affected by impaired dark adaptation, and the company plans European commercialization in 2027, subject to CE marking.",
+          "tag": "Imaging"
+        }
+      ],
+      "lead": {
+        "section": "fda",
+        "h": "Congress passed a health package that raises 2027 Medicare physician fee schedule payments by 2.365% for most physicians",
+        "url": "https://www.medicaleconomics.com/view/physician-groups-welcome-medicare-pay-relief-prior-authorization-reform-in-senate-passed-bill",
+        "src": "Medical Economics",
+        "ctx": "The Health Care Extenders and Improvement Act, which passed the House 358-6 and the Senate by voice vote, sets the increase at 1.864% for qualifying alternative payment model participants through December 31, 2027, and was sent to the president for signature. It also raises the budget neutrality trigger from $20 million to $57.64 million starting in 2028 and extends the 2% Medicare sequestration cut as an offset.",
+        "tag": "Payment",
+        "why": "The fee schedule increase runs only through December 31, 2027, so the Medicare payment relief for physician practices, including retina practices, is limited to one year."
+      },
+      "numbers": [
+        {
+          "big": "2.365%",
+          "label": "2027 Medicare physician fee schedule increase for most physicians under the Health Care Extenders and Improvement Act."
+        },
+        {
+          "big": "40%",
+          "label": "Children with Vogt-Koyanagi-Harada disease who had a recurrence in the 20-year pediatric cohort."
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "top": [
