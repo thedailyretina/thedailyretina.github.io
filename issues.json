@@ -1,6 +1,59 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "issues": [
+    {
+      "date": "2026-12-25",
+      "top": [
+        {
+          "h": "Starting a GLP-1 receptor agonist or SGLT2 inhibitor was not associated with a detectable change in anti-VEGF injection burden in patients with diabetes already receiving injections",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43237333/",
+          "src": "Retina"
+        },
+        {
+          "h": "A disproportionality analysis of FDA Adverse Event Reporting System data found strong reporting signals for ocular adverse events with pegcetacoplan",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43237538/",
+          "src": "Cutan Ocul Toxicol"
+        }
+      ],
+      "items": [
+        {
+          "section": "research",
+          "h": "Starting a GLP-1 receptor agonist or SGLT2 inhibitor was not associated with a detectable change in anti-VEGF injection burden in patients with diabetes already receiving injections",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43237333/",
+          "src": "Retina",
+          "ctx": "In an Ontario population-based matched cohort of 1,074 patients (358 per group) who had received at least 2 intravitreal anti-VEGF injections before starting either drug class (at least 180 days of use), mean annual injection rates were 3.63 with GLP-1 receptor agonists, 3.46 with SGLT2 inhibitors and 3.74 in matched controls (P > .05). The authors still advise monitoring patients with pre-existing retinopathy or rapid HbA1c declines, given potential ocular risks of rapid glucose lowering.",
+          "tag": "Diabetes",
+          "lead": true
+        },
+        {
+          "section": "research",
+          "h": "A disproportionality analysis of FDA Adverse Event Reporting System data found strong reporting signals for ocular adverse events with pegcetacoplan",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43237538/",
+          "src": "Cutan Ocul Toxicol",
+          "ctx": "Among 1,112 adverse event reports, eye disorders were the most frequently reported system organ class (ROR, 17.65), the hub adverse events were anterior segment neovascularization, iris hemorrhage, choroidal neovascularization, hemorrhagic occlusive retinal vasculitis and retinal occlusive vasculitis, and the median time to onset of ocular events was 28 days.",
+          "tag": "GA"
+        }
+      ],
+      "lead": {
+        "section": "research",
+        "h": "Starting a GLP-1 receptor agonist or SGLT2 inhibitor was not associated with a detectable change in anti-VEGF injection burden in patients with diabetes already receiving injections",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43237333/",
+        "src": "Retina",
+        "ctx": "In an Ontario population-based matched cohort of 1,074 patients (358 per group) who had received at least 2 intravitreal anti-VEGF injections before starting either drug class (at least 180 days of use), mean annual injection rates were 3.63 with GLP-1 receptor agonists, 3.46 with SGLT2 inhibitors and 3.74 in matched controls (P > .05). The authors still advise monitoring patients with pre-existing retinopathy or rapid HbA1c declines, given potential ocular risks of rapid glucose lowering.",
+        "tag": "Diabetes",
+        "why": "For patients with diabetes already on anti-VEGF therapy, this retrospective study found no detectable change in injection frequency after starting a GLP-1 receptor agonist or SGLT2 inhibitor, which bears on concerns about GLP-1 receptor agonist-associated retinopathy progression."
+      },
+      "numbers": [
+        {
+          "big": "1,074",
+          "label": "Matched patients with diabetes in the Ontario study of GLP-1 receptor agonists, SGLT2 inhibitors and anti-VEGF injection burden."
+        },
+        {
+          "big": "28 days",
+          "label": "Median time to onset of ocular adverse events reported with pegcetacoplan in FAERS."
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "top": [
