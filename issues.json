@@ -1,6 +1,88 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "issues": [
+    {
+      "date": "2026-12-28",
+      "top": [
+        {
+          "h": "Major vision-threatening adverse events occurred in 7.9% of eyes after complete vitrectomy for floaters in patients younger than 50",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239412/",
+          "src": "Vision (Basel)"
+        },
+        {
+          "h": "Visual acuity gains after voretigene neparvovec were sustained at 3 years in a small pediatric cohort",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43241948/",
+          "src": "BMJ Open Ophthalmology"
+        },
+        {
+          "h": "CMS posted the final January 2027 Medicare Part B drug payment limit files",
+          "url": "https://www.cms.gov/medicare/payment/part-b-drugs/asp-pricing-files",
+          "src": "CMS"
+        }
+      ],
+      "items": [
+        {
+          "section": "research",
+          "h": "Major vision-threatening adverse events occurred in 7.9% of eyes after complete vitrectomy for floaters in patients younger than 50",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239412/",
+          "src": "Vision (Basel)",
+          "ctx": "In a retrospective single-surgeon series of 89 eyes (66 patients, mean age 37.0 years, 96.6% phakic), PVD induction was required in 83.1%, retinal breaks treated with retinopexy were documented in 15.7%, and no postoperative rhegmatogenous retinal detachment was diagnosed over a median 35 months of follow-up. Adverse events included 1 endophthalmitis, 1 macular hole and 2 iatrogenic visual field defects, and 14.5% of eyes left phakic later had cataract surgery.",
+          "tag": "Surgery",
+          "lead": true
+        },
+        {
+          "section": "research",
+          "h": "Visual acuity gains after voretigene neparvovec were sustained at 3 years in a small pediatric cohort",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43241948/",
+          "src": "BMJ Open Ophthalmology",
+          "ctx": "In 6 children (12 eyes) with biallelic RPE65-mediated retinal dystrophy, mean BCVA improved from 1.0 to 0.5 logMAR at 36 months and was stable between 12 and 36 months, while injection site-related chorioretinal atrophy developed in 11 of 12 eyes and enlarged from 1.0 to 3.9 mm2.",
+          "tag": "IRD"
+        },
+        {
+          "section": "fda",
+          "h": "CMS posted the final January 2027 Medicare Part B drug payment limit files",
+          "url": "https://www.cms.gov/medicare/payment/part-b-drugs/asp-pricing-files",
+          "src": "CMS",
+          "ctx": "The January 2027 Medicare Part B Payment Limit Files and the January 2027 NDC-HCPCS Crosswalk are posted as final files on the CMS ASP pricing files page.",
+          "tag": "Payment"
+        },
+        {
+          "section": "research",
+          "h": "Type 2 diabetes accounted for 5.04 million prevalent cases of blindness and vision impairment worldwide in 2023, per Global Burden of Disease estimates",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43243791/",
+          "src": "Diabetes Research and Clinical Practice",
+          "ctx": "Age-standardized prevalence rose from 28.96 to 54.92 per 100,000 between 1990 and 2023, and both forecasting models projected rising case counts through 2050, although the estimates rely on GBD modeling in data-sparse settings.",
+          "tag": "Diabetes"
+        },
+        {
+          "section": "research",
+          "h": "Subfoveal choroidal thickness fell by 30.7 μm over the first year of anti-VEGF therapy for neovascular AMD, with most of the decrease by month 3",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43242425/",
+          "src": "Acta Ophthalmologica",
+          "ctx": "In a Swedish retrospective cohort of 1,369 treatment-naive eyes, thickness decreased by 19.7 μm at 3 months, and the authors note that without an untreated control group the change cannot be fully separated from natural progression or aging.",
+          "tag": "nAMD"
+        }
+      ],
+      "lead": {
+        "section": "research",
+        "h": "Major vision-threatening adverse events occurred in 7.9% of eyes after complete vitrectomy for floaters in patients younger than 50",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43239412/",
+        "src": "Vision (Basel)",
+        "ctx": "In a retrospective single-surgeon series of 89 eyes (66 patients, mean age 37.0 years, 96.6% phakic), PVD induction was required in 83.1%, retinal breaks treated with retinopexy were documented in 15.7%, and no postoperative rhegmatogenous retinal detachment was diagnosed over a median 35 months of follow-up. Adverse events included 1 endophthalmitis, 1 macular hole and 2 iatrogenic visual field defects, and 14.5% of eyes left phakic later had cataract surgery.",
+        "tag": "Surgery",
+        "why": "For younger, mostly phakic patients weighing complete vitrectomy for floaters, this uncontrolled series gives specific complication and lens-related morbidity rates to use in preoperative counseling."
+      },
+      "numbers": [
+        {
+          "big": "7.9%",
+          "label": "Eyes with major vision-threatening adverse events after complete vitrectomy for floaters in patients younger than 50."
+        },
+        {
+          "big": "5.04 million",
+          "label": "Prevalent cases of blindness and vision impairment attributable to type 2 diabetes worldwide in 2023."
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "top": [
