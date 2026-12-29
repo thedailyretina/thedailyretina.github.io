@@ -1,6 +1,76 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "issues": [
+    {
+      "date": "2026-12-29",
+      "top": [
+        {
+          "h": "In 140 published eyes with intraocular inflammation after faricimab, 6 of the 15 eyes with occlusive retinal vasculitis had persistent severe vision loss",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249274/",
+          "src": "Clinical Ophthalmology"
+        },
+        {
+          "h": "Johnson & Johnson completed its $2.2 billion upfront acquisition of Ollin Biosciences, adding the VEGF/Ang2 bispecific OLN324",
+          "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline",
+          "src": "Johnson & Johnson"
+        },
+        {
+          "h": "Retinal thinning after epiretinal membrane surgery varied with preoperative ectopic inner foveal layer stage in a 502-eye series",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249296/",
+          "src": "Clinical Ophthalmology"
+        }
+      ],
+      "items": [
+        {
+          "section": "research",
+          "h": "In 140 published eyes with intraocular inflammation after faricimab, 6 of the 15 eyes with occlusive retinal vasculitis had persistent severe vision loss",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249274/",
+          "src": "Clinical Ophthalmology",
+          "ctx": "A systematic review of 32 case series and reports (140 eyes, 109 patients) found delayed onset in 60.0% of eyes with timing data (median 21 days), intraocular pressure of 24 mmHg or higher in 50.0% of eyes with data, and recurrent inflammation in 12 of 16 rechallenged eyes, while 62 of 80 eyes with paired acuity returned to within 2 lines of baseline. The authors note that real-world cohorts report such inflammation as rare and mostly mild, and that published cases overrepresent severe and vasculitic events.",
+          "tag": "Uveitis",
+          "lead": true
+        },
+        {
+          "section": "industry",
+          "h": "Johnson & Johnson completed its $2.2 billion upfront acquisition of Ollin Biosciences, adding the VEGF/Ang2 bispecific OLN324",
+          "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline",
+          "src": "Johnson & Johnson",
+          "ctx": "J&J describes OLN324 as an investigational phase 3 bispecific fusion protein for retinal vascular diseases including wet AMD and diabetic macular edema, with potential additional regulatory and commercial milestone payments.",
+          "tag": "nAMD"
+        },
+        {
+          "section": "research",
+          "h": "Retinal thinning after epiretinal membrane surgery varied with preoperative ectopic inner foveal layer stage in a 502-eye series",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249296/",
+          "src": "Clinical Ophthalmology",
+          "ctx": "In a retrospective series of eyes undergoing combined cataract surgery and vitrectomy, central foveal thickness, central retinal thickness and macular volume did not change significantly at 6 months in stage 1 but fell significantly in stages 2 to 4, while BCVA improved in all stages.",
+          "tag": "Surgery"
+        }
+      ],
+      "lead": {
+        "section": "research",
+        "h": "In 140 published eyes with intraocular inflammation after faricimab, 6 of the 15 eyes with occlusive retinal vasculitis had persistent severe vision loss",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43249274/",
+        "src": "Clinical Ophthalmology",
+        "ctx": "A systematic review of 32 case series and reports (140 eyes, 109 patients) found delayed onset in 60.0% of eyes with timing data (median 21 days), intraocular pressure of 24 mmHg or higher in 50.0% of eyes with data, and recurrent inflammation in 12 of 16 rechallenged eyes, while 62 of 80 eyes with paired acuity returned to within 2 lines of baseline. The authors note that real-world cohorts report such inflammation as rare and mostly mild, and that published cases overrepresent severe and vasculitic events.",
+        "tag": "Uveitis",
+        "why": "For eyes that develop inflammation after faricimab, these pooled case data on delayed onset, frequent recurrence after rechallenge and poor outcomes with occlusive vasculitis support the authors' suggestion that careful posterior-segment examination and consideration of fluorescein angiography may be appropriate when vasculitis is suspected."
+      },
+      "numbers": [
+        {
+          "big": "6 of 15",
+          "label": "Eyes with occlusive retinal vasculitis after faricimab that had persistent severe vision loss (more than 0.5 logMAR) in published cases."
+        },
+        {
+          "big": "12 of 16",
+          "label": "Rechallenged eyes with recurrent inflammation after faricimab in published cases."
+        },
+        {
+          "big": "$2.2 billion",
+          "label": "Upfront price Johnson & Johnson paid for Ollin Biosciences."
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "top": [
