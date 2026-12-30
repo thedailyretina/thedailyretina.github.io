@@ -1,6 +1,84 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "issues": [
+    {
+      "date": "2026-12-30",
+      "top": [
+        {
+          "h": "Botaretigene sparoparvovec did not meet its primary mobility end point in a phase 3 randomized trial for RPGR-associated X-linked retinitis pigmentosa",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43254238/",
+          "src": "Ophthalmology (PubMed)"
+        },
+        {
+          "h": "Earlier vitrectomy for diabetic vitreous hemorrhage was associated with favorable visual recovery in a meta-analysis, at low certainty",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43254333/",
+          "src": "Ophthalmology Retina (PubMed)"
+        },
+        {
+          "h": "Retinoblastoma incidence was higher in boys than girls in 2 worldwide cohorts totaling 9,913 children",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43254239/",
+          "src": "Ophthalmology (PubMed)"
+        }
+      ],
+      "items": [
+        {
+          "section": "research",
+          "h": "Botaretigene sparoparvovec did not meet its primary mobility end point in a phase 3 randomized trial for RPGR-associated X-linked retinitis pigmentosa",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43254238/",
+          "src": "Ophthalmology (PubMed)",
+          "ctx": "At week 52, the vision-guided mobility responder rate was 27.3% with pooled low- and high-dose bilateral subretinal treatment (n=55) vs 13.3% with deferred treatment (n=30) (difference, 13.4%; 95% CI, −3.6% to 30.5%; P=.247). Secondary end points favored treatment, including mean retinal sensitivity within the central 10 degrees (LS difference, 1.2 dB) and low-luminance acuity in the worse-seeing eye (LS difference, 5.9 ETDRS letters), while BCVA changes were similar between groups.",
+          "tag": "IRD",
+          "lead": true
+        },
+        {
+          "section": "research",
+          "h": "Earlier vitrectomy for diabetic vitreous hemorrhage was associated with favorable visual recovery in a meta-analysis, at low certainty",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43254333/",
+          "src": "Ophthalmology Retina (PubMed)",
+          "ctx": "Across 8 studies (1263 eyes), study-defined earlier PPV had a relative risk of 1.48 (95% CI, 1.30-1.69) for favorable visual recovery, and anti-VEGF therapy vs observation was associated with less recurrent hemorrhage (RR, 0.62) and subsequent vitrectomy (RR, 0.61), at moderate certainty.",
+          "tag": "DR"
+        },
+        {
+          "section": "research",
+          "h": "Retinoblastoma incidence was higher in boys than girls in 2 worldwide cohorts totaling 9,913 children",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43254239/",
+          "src": "Ophthalmology (PubMed)",
+          "ctx": "After accounting for national sex ratios at birth, the male-to-female incidence rate ratio was 1.12 (95% CI, 1.06-1.18) among 5562 children diagnosed in 2024 and 1.12 (95% CI, 1.04-1.20) in a 2017 validation cohort, and boys more often had extraocular extension.",
+          "tag": "Oncology"
+        },
+        {
+          "section": "research",
+          "h": "Qualitative OCT features independently predicted progression from early or intermediate AMD to geographic atrophy and MNV in a 730-eye cohort",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43254334/",
+          "src": "Ophthalmology Retina (PubMed)",
+          "ctx": "In this single-center retrospective study, 8 biomarkers including thin and thick double-layer sign and calcified drusen predicted GA or large hypertransmission defects (C-index 0.790; optimism-corrected 0.760) and 5 predicted MNV (C-index 0.715; optimism-corrected 0.687), findings the authors describe as hypothesis-generating.",
+          "tag": "AMD"
+        }
+      ],
+      "lead": {
+        "section": "research",
+        "h": "Botaretigene sparoparvovec did not meet its primary mobility end point in a phase 3 randomized trial for RPGR-associated X-linked retinitis pigmentosa",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43254238/",
+        "src": "Ophthalmology (PubMed)",
+        "ctx": "At week 52, the vision-guided mobility responder rate was 27.3% with pooled low- and high-dose bilateral subretinal treatment (n=55) vs 13.3% with deferred treatment (n=30) (difference, 13.4%; 95% CI, −3.6% to 30.5%; P=.247). Secondary end points favored treatment, including mean retinal sensitivity within the central 10 degrees (LS difference, 1.2 dB) and low-luminance acuity in the worse-seeing eye (LS difference, 5.9 ETDRS letters), while BCVA changes were similar between groups.",
+        "tag": "IRD",
+        "why": "For patients with RPGR-associated XLRP asking about gene therapy, the peer-reviewed phase 3 data show no statistically significant benefit on the primary mobility end point, with improvements seen in secondary measures of retinal sensitivity, low-luminance acuity and patient-reported outcomes."
+      },
+      "numbers": [
+        {
+          "big": "27.3%",
+          "label": "Week-52 mobility responder rate with pooled botaretigene sparoparvovec treatment, vs 13.3% with deferred treatment."
+        },
+        {
+          "big": "9,913",
+          "label": "Children with retinoblastoma across the 2 worldwide cohorts."
+        },
+        {
+          "big": "1263",
+          "label": "Eyes in the 8 studies comparing earlier vs later vitrectomy for favorable visual recovery."
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "top": [
