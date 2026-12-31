@@ -1,6 +1,59 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "issues": [
+    {
+      "date": "2026-12-31",
+      "top": [
+        {
+          "h": "No serious events or withdrawals occurred with intravitreal methotrexate (ADX-2191) in an 8-participant open-label phase 2 trial in RHO-associated autosomal dominant retinitis pigmentosa",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43258541/",
+          "src": "Translational Vision Science & Technology"
+        },
+        {
+          "h": "Handheld retinal cameras had pooled sensitivity of 0.88 and specificity of 0.86 for diabetic retinopathy screening in remote and underserved settings",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43254108/",
+          "src": "Survey of Ophthalmology"
+        }
+      ],
+      "items": [
+        {
+          "section": "research",
+          "h": "No serious events or withdrawals occurred with intravitreal methotrexate (ADX-2191) in an 8-participant open-label phase 2 trial in RHO-associated autosomal dominant retinitis pigmentosa",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43258541/",
+          "src": "Translational Vision Science & Technology",
+          "ctx": "Participants with pathogenic RHO variants received injections in the worse-seeing eye every 4 weeks (n = 4) or every 2 weeks (n = 4), with follow-up through 120 days, and treatment-emergent adverse events were mild with no withdrawals. The authors report preliminary functional improvements, including in visual acuity and microperimetry, and one coauthor is affiliated with Aldeyra Therapeutics.",
+          "tag": "IRD",
+          "lead": true
+        },
+        {
+          "section": "research",
+          "h": "Handheld retinal cameras had pooled sensitivity of 0.88 and specificity of 0.86 for diabetic retinopathy screening in remote and underserved settings",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43254108/",
+          "src": "Survey of Ophthalmology",
+          "ctx": "A systematic review and meta-analysis of 8 studies with 18,592 participants from 8 countries found that, among the 5 studies reporting diagnostic performance, pooled sensitivity was 0.88 (95% CI, 0.83-0.91) and specificity was 0.86 (95% CI, 0.81-0.90); the authors note that standardized image-quality measures, severity classification, referral completion and economic outcomes require further investigation.",
+          "tag": "DR"
+        }
+      ],
+      "lead": {
+        "section": "research",
+        "h": "No serious events or withdrawals occurred with intravitreal methotrexate (ADX-2191) in an 8-participant open-label phase 2 trial in RHO-associated autosomal dominant retinitis pigmentosa",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43258541/",
+        "src": "Translational Vision Science & Technology",
+        "ctx": "Participants with pathogenic RHO variants received injections in the worse-seeing eye every 4 weeks (n = 4) or every 2 weeks (n = 4), with follow-up through 120 days, and treatment-emergent adverse events were mild with no withdrawals. The authors report preliminary functional improvements, including in visual acuity and microperimetry, and one coauthor is affiliated with Aldeyra Therapeutics.",
+        "tag": "IRD",
+        "why": "For RHO-associated autosomal dominant RP, a condition without approved pharmacologic therapies, these small, nonrandomized, open-label data support further evaluation of ADX-2191 in larger randomized trials but do not establish efficacy."
+      },
+      "numbers": [
+        {
+          "big": "18,592",
+          "label": "Participants across the 8 studies of handheld retinal cameras for diabetic retinopathy screening."
+        },
+        {
+          "big": "8",
+          "label": "Participants with RHO-associated retinitis pigmentosa treated with intravitreal ADX-2191 in the phase 2 trial."
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "top": [
