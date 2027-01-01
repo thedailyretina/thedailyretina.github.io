@@ -1,6 +1,88 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "issues": [
+    {
+      "date": "2027-01-01",
+      "top": [
+        {
+          "h": "Scleral-fixated IOL implantation and IOL exchange with vitrectomy carried a pooled 9% rate of IOL dislocation requiring reoperation in a meta-analysis of 12,663 eyes in the United States",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43262342/",
+          "src": "Retina"
+        },
+        {
+          "h": "Macular holes appearing 12 months or more after vitrectomy were associated with high myopia and posterior staphyloma in a 3,017-eye series",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43262340/",
+          "src": "Retina"
+        },
+        {
+          "h": "Total-area enlargement rates of large hypertransmission defects on en face OCT depended strongly on lesion size at the start of each annual interval in 221 eyes with non-exudative AMD, while square-root and perimeter-adjusted rates reduced this dependence",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43263403/",
+          "src": "American Journal of Ophthalmology"
+        }
+      ],
+      "items": [
+        {
+          "section": "research",
+          "h": "Scleral-fixated IOL implantation and IOL exchange with vitrectomy carried a pooled 9% rate of IOL dislocation requiring reoperation in a meta-analysis of 12,663 eyes in the United States",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43262342/",
+          "src": "Retina",
+          "ctx": "Across 7 retrospective cohort studies, all rated at moderate risk of bias, cystoid macular edema was the most common complication (14%; 95% CI, 8%-20%), with retinal detachment in 3% and endophthalmitis in under 1%. Three studies reported best-corrected visual acuity improvements ranging from -0.47 logMAR (4.7 ETDRS lines) to -0.68 logMAR (6.8 ETDRS lines)",
+          "tag": "Surgery",
+          "lead": true
+        },
+        {
+          "section": "research",
+          "h": "Macular holes appearing 12 months or more after vitrectomy were associated with high myopia and posterior staphyloma in a 3,017-eye series",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43262340/",
+          "src": "Retina",
+          "ctx": "De novo holes formed in 8 of 2,901 eyes (0.28%) vitrectomized for other indications, and 3 of 116 eyes reopened after primary macular hole repair; the 5 delayed-onset eyes had longer baseline axial length than the 6 early-onset eyes (30.66 vs 24.20 mm), although only 11 eyes were analyzed in total.",
+          "tag": "Surgery"
+        },
+        {
+          "section": "research",
+          "h": "Total-area enlargement rates of large hypertransmission defects on en face OCT depended strongly on lesion size at the start of each annual interval in 221 eyes with non-exudative AMD, while square-root and perimeter-adjusted rates reduced this dependence",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43263403/",
+          "src": "American Journal of Ophthalmology",
+          "ctx": "The authors recommend that clinical trials stratify lesions projected to remain smaller than 0.90 disc areas from larger ones and use square-root or perimeter-adjusted enlargement rates for the smaller lesions.",
+          "tag": "AMD"
+        },
+        {
+          "section": "research",
+          "h": "Quiescent myopic macular neovascularization, epiretinal membrane, macular retinoschisis, and longer axial length were among factors associated with myopic macular degeneration progression in a Singapore cohort",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43258542/",
+          "src": "IOVS",
+          "ctx": "In 854 eyes of 461 patients, pre-existing META-PM grade 2-4 disease carried the highest odds of progression (odds ratio, 7.712), followed by quiescent MNV (odds ratio, 3.335), and the authors note the associations need validation in independent cohorts.",
+          "tag": "Myopia"
+        },
+        {
+          "section": "research",
+          "h": "A review of observational studies found no consistent link between GLP-1 receptor agonists and exudative AMD, with a potential protective association for nonexudative AMD",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43262341/",
+          "src": "Retina",
+          "ctx": "The review covered 10 studies on each AMD type and cited reliance on administrative diagnosis codes in 9 of 10 studies, potential confounding by indication, limited use of negative controls, and short or variable follow-up as key limitations.",
+          "tag": "AMD"
+        }
+      ],
+      "lead": {
+        "section": "research",
+        "h": "Scleral-fixated IOL implantation and IOL exchange with vitrectomy carried a pooled 9% rate of IOL dislocation requiring reoperation in a meta-analysis of 12,663 eyes in the United States",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43262342/",
+        "src": "Retina",
+        "ctx": "Across 7 retrospective cohort studies, all rated at moderate risk of bias, cystoid macular edema was the most common complication (14%; 95% CI, 8%-20%), with retinal detachment in 3% and endophthalmitis in under 1%. Three studies reported best-corrected visual acuity improvements ranging from -0.47 logMAR (4.7 ETDRS lines) to -0.68 logMAR (6.8 ETDRS lines)",
+        "tag": "Surgery",
+        "why": "The pooled rates give U.S.-based benchmarks for IOL dislocation and vitreoretinal complications when choosing a technique for eyes without adequate capsular support, although all included studies were retrospective with moderate risk of bias."
+      },
+      "numbers": [
+        {
+          "big": "12,663",
+          "label": "eyes pooled in the U.S. meta-analysis of scleral-fixated IOL implantation and IOL exchange with vitrectomy."
+        },
+        {
+          "big": "0.28%",
+          "label": "of eyes vitrectomized for non-macular hole indications that developed a de novo macular hole."
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "top": [
